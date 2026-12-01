@@ -455,26 +455,17 @@ This chapter stresses the importance of developing students’ knowledge of how 
 
 In the chapter’s three major sections, we first articulate why the learning of science and engineering practices is important for K-12 students and why these practices should reflect those of professional scientists and engineers. Second, we describe in detail eight practices we consider essential for learning science and engineering in grades K-12 (see Box 3-1). Finally, we conclude that acquiring skills in these practices supports a better understanding of how scientific knowledge is produced and how engineering solutions are developed. Such understanding will help students become more critical consumers of scientific information.
 
-Page 42
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 BOX 3-1
 
 PRACTICES FOR K-12 SCIENCE CLASSROOMS
 
 1. Asking questions (for science) and defining problems (for engineering)
-
 2. Developing and using models
-
 3. Planning and carrying out investigations
-
 4. Analyzing and interpreting data
-
 5. Using mathematics and computational thinking
-
 6. Constructing explanations (for science) and designing solutions (for engineering)
-
 7. Engaging in argument from evidence
-
 8. Obtaining, evaluating, and communicating information
 
 Throughout the discussion, we consider practices both of science and engineering. In many cases, the practices in the two fields are similar enough that they can be discussed together. In other cases, however, they are considered separately.
@@ -483,13 +474,7 @@ WHY PRACTICES?
 
 Engaging in the practices of science helps students understand how scientific knowledge develops; such direct involvement gives them an appreciation of the wide range of approaches that are used to investigate, model, and explain the world. Engaging in the practices of engineering likewise helps students understand the work of engineers, as well as the links between engineering and science. Participation in these practices also helps students form an understanding of the crosscutting concepts and disciplinary ideas of science and engineering; moreover, it makes students’ knowledge more meaningful and embeds it more deeply into their worldview.
 
-The actual doing of science or engineering can also pique students’ curiosity, capture their interest, and motivate their continued study; the insights thus gained help them recognize that the work of scientists and engineers is a creative
-
-Page 43
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-The actual doing of science or engineering can pique students’ curiosity, capture their interest, and motivate their continued study.
-
-endeavor [5, 6]—one that has deeply affected the world they live in. Students may then recognize that science and engineering can contribute to meeting many of the major challenges that confront society today, such as generating sufficient energy, preventing and treating disease, maintaining supplies of fresh water and food, and addressing climate change. Any education that focuses predominantly on the detailed products of scientific labor—the facts of science—without developing an understanding of how those facts were established or that ignores the many important applications of science in the world misrepresents science and marginalizes the importance of engineering.
+The actual doing of science or engineering can also pique students’ curiosity, capture their interest, and motivate their continued study; the insights thus gained help them recognize that the work of scientists and engineers is a creative endeavor [5, 6]—one that has deeply affected the world they live in. Students may then recognize that science and engineering can contribute to meeting many of the major challenges that confront society today, such as generating sufficient energy, preventing and treating disease, maintaining supplies of fresh water and food, and addressing climate change. Any education that focuses predominantly on the detailed products of scientific labor—the facts of science—without developing an understanding of how those facts were established or that ignores the many important applications of science in the world misrepresents science and marginalizes the importance of engineering.
 
 Understanding How Scientists Work
 
@@ -565,35 +550,35 @@ DISTINGUISHING PRACTICES IN SCIENCE FROM THOSE IN ENGINEERING
 
 1. Asking Questions and Defining Problems
 
-Science begins with a question about a phenomenon, such as “Why is the sky blue?” or “What causes cancer?,” and seeks to develop theories that can provide explanatory answers to such questions. A basic practice of the scientist is formulating empirically answerable questions about phenomena, establishing what is already known, and determining what questions have yet to be satisfactorily answered.	 	
+Science begins with a question about a phenomenon, such as “Why is the sky blue?” or “What causes cancer?,” and seeks to develop theories that can provide explanatory answers to such questions. A basic practice of the scientist is formulating empirically answerable questions about phenomena, establishing what is already known, and determining what questions have yet to be satisfactorily answered.	
 
 Engineering begins with a problem, need, or desire that suggests an engineering problem that needs to be solved. A societal problem such as reducing the nation’s dependence on fossil fuels may engender a variety of engineering problems, such as designing more efficient transportation systems, or alternative power generation devices such as improved solar cells. Engineers ask questions to define the engineering problem, determine criteria for a successful solution, and identify constraints.
 
 
 2. Developing and Using Models
 
-Science often involves the construction and use of a wide variety of models and simulations to help develop explanations about natural phenomena. Models make it possible to go beyond observables and imagine a world not yet seen. Models enable predictions of the form “if … then … therefore” to be made in order to test hypothetical explanations.	 	
+Science often involves the construction and use of a wide variety of models and simulations to help develop explanations about natural phenomena. Models make it possible to go beyond observables and imagine a world not yet seen. Models enable predictions of the form “if … then … therefore” to be made in order to test hypothetical explanations.	
 
 Engineering makes use of models and simulations to analyze existing systems so as to see where flaws might occur or to test possible solutions to a new problem. Engineers also call on models of various sorts to test proposed systems and to recognize the strengths and limitations of their designs.
 
 
 3. Planning and Carrying Out Investigations
 
-Scientific investigation may be conducted in the field or the laboratory. A major practice of scientists is planning and carrying out a systematic investigation, which requires the identification of what is to be recorded and, if applicable, what are to be treated as the dependent and independent variables (control of variables). Observations and data collected from such work are used to test existing theories and explanations or to revise and develop new ones.	 	
+Scientific investigation may be conducted in the field or the laboratory. A major practice of scientists is planning and carrying out a systematic investigation, which requires the identification of what is to be recorded and, if applicable, what are to be treated as the dependent and independent variables (control of variables). Observations and data collected from such work are used to test existing theories and explanations or to revise and develop new ones.
 
 Engineers use investigation both to gain data essential for specifying design criteria or parameters and to test their designs. Like scientists, engineers must identify relevant variables, decide how they will be measured, and collect data for analysis. Their investigations help them to identify how effective, efficient, and durable their designs may be under a range of conditions.
 
 
 4. Analyzing and Interpreting Data
 
-Scientific investigations produce data that must be analyzed in order to derive meaning. Because data usually do not speak for themselves, scientists use a range of tools—including tabulation, graphical interpretation, visualization, and statistical analysis—to identify the significant features and patterns in the data. Sources of error are identified and the degree of certainty calculated. Modern technology makes the collection of large data sets much easier, thus providing many secondary sources for analysis.	 	
+Scientific investigations produce data that must be analyzed in order to derive meaning. Because data usually do not speak for themselves, scientists use a range of tools—including tabulation, graphical interpretation, visualization, and statistical analysis—to identify the significant features and patterns in the data. Sources of error are identified and the degree of certainty calculated. Modern technology makes the collection of large data sets much easier, thus providing many secondary sources for analysis.	
 
 Engineers analyze data collected in the tests of their designs and investigations; this allows them to compare different solutions and determine how well each one meets specific design criteria—that is, which design best solves the problem within the given constraints. Like scientists, engineers require a range of tools to identify the major patterns and interpret the results.
 
 
 5. Using Mathematics and Computational Thinking
 
-In science, mathematics and computation are fundamental tools for representing physical variables and their relationships. They are used for a range of tasks, such as constructing simulations, statistically analyzing data, and recognizing, expressing, and applying quantitative relationships. Mathematical and computational approaches enable predictions of the behavior of physical systems, along with the testing of such predictions. Moreover, statistical techniques are invaluable for assessing the significance of patterns or correlations.	 	
+In science, mathematics and computation are fundamental tools for representing physical variables and their relationships. They are used for a range of tasks, such as constructing simulations, statistically analyzing data, and recognizing, expressing, and applying quantitative relationships. Mathematical and computational approaches enable predictions of the behavior of physical systems, along with the testing of such predictions. Moreover, statistical techniques are invaluable for assessing the significance of patterns or correlations.	
 
 In engineering, mathematical and computational representations of established relationships and principles are an integral part of design. For example, structural engineers create mathematically based analyses of designs to calculate whether they can stand up to the expected stresses of use and if they can be completed within acceptable budgets. Moreover, simulations of designs provide an effective test bed for the development of designs and their improvement.
 
@@ -607,7 +592,7 @@ Engineering design, a systematic process for solving engineering problems, is ba
 
 7. Engaging in Argument from Evidence
 
-In science, reasoning and argument are essential for identifying the strengths and weaknesses of a line of reasoning and for finding the best explanation for a natural phenomenon. Scientists must defend their explanations, formulate evidence based on a solid foundation of data, examine their own understanding in light of the evidence and comments offered by others, and collaborate with peers in searching for the best explanation for the phenomenon being investigated.	 	
+In science, reasoning and argument are essential for identifying the strengths and weaknesses of a line of reasoning and for finding the best explanation for a natural phenomenon. Scientists must defend their explanations, formulate evidence based on a solid foundation of data, examine their own understanding in light of the evidence and comments offered by others, and collaborate with peers in searching for the best explanation for the phenomenon being investigated.	
 
 In engineering, reasoning and argument are essential for finding the best possible solution to a problem. Engineers collaborate with their peers throughout the design process, with a critical stage being the selection of the most promising solution among a field of competing ideas. Engineers use systematic methods to compare alternatives, formulate evidence based on test data, make arguments from evidence to defend their conclusions, evaluate critically the ideas of others, and revise their designs in order to achieve the best solution to the problem at hand.
 
@@ -618,7 +603,7 @@ Science cannot advance if scientists are unable to communicate their findings cl
 Engineers cannot produce new or improved technologies if the advantages of their designs are not communicated clearly and persuasively. Engineers need to be able to express their ideas, orally and in writing, with the use of tables, graphs, drawings, or models and by engaging in extended discussions with peers. Moreover, as with scientists, they need to be able to derive meaning from colleagues’ texts, evaluate the information, and apply it usefully. In engineering and science alike, new technologies are now routinely available that extend the possibilities for collaboration and communication.
 
 
-Practice 1
+** Practice 1
 
 Asking Questions and Defining Problems
 
@@ -652,7 +637,7 @@ What are the possible trade-offs? And more questions arise when testing solution
 
 The experience of learning science and engineering should therefore develop students’ ability to ask—and indeed, encourage them to ask—well-formulated questions that can be investigated empirically. Students also need to recognize the distinction between questions that can be answered empirically and those that are answerable only in other domains of knowledge or human experience.
 
-** GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -669,11 +654,11 @@ By grade 12, students should be able to
 - For engineering, ask questions about the need or desire to be met in order to define constraints and specifications for a solution.
 
 
-** PROGRESSION
+*** PROGRESSION
 
 Students at any grade level should be able to ask questions of each other about the texts they read, the features of the phenomena they observe, and the conclusions they draw from their models or scientific investigations. For engineering, they should ask questions to define the problem to be solved and to elicit ideas that lead to the constraints and specifications for its solution. As they progress across the grades, their questions should become more relevant, focused, and sophisticated. Facilitating such evolution will require a classroom culture that respects and values good questions, that offers students opportunities to refine their questions and questioning strategies, and that incorporates the teaching of effective questioning strategies across all grade levels. As a result, students will become increasingly proficient at posing questions that request relevant empirical evidence; that seek to refine a model, an explanation, or an engineering problem; or that challenge the premise of an argument or the suitability of a design.
 
-Practice 2
+** Practice 2
 
 Developing and Using Models
 
@@ -685,7 +670,7 @@ Scientists use models (from here on, for the sake of simplicity, we use the term
 
 Engineering makes use of models to analyze existing systems; this allows engineers to see where or under what conditions flaws might develop or to test possible solutions to a new problem. Engineers also use models to visualize a design and take it to a higher level of refinement, to communicate a design’s features to others, and as prototypes for testing design performance. Models, particularly modern computer simulations that encode relevant physical laws and properties of materials, can be especially helpful both in realizing and testing designs for structures, such as buildings, bridges, or aircraft, that are expensive to construct and that must survive extreme conditions that occur only on rare occasions. Other types of engineering problems also benefit from use of specialized computer-based simulations in their design and testing phases. But as in science, engineers who use models must be aware of their intrinsic limitations and test them against known situations to ensure that they are reliable.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -699,13 +684,13 @@ By grade 12, students should be able to
 
 - Make and use a model to test a design, or aspects of a design, and to compare the effectiveness of different design solutions.
 
-PROGRESSION
+*** PROGRESSION
 
 Modeling can begin in the earliest grades, with students’ models progressing from concrete “pictures” and/or physical scale models (e.g., a toy car) to more abstract representations of relevant relationships in later grades, such as a diagram representing forces on a particular object in a system. Students should be asked to use diagrams, maps, and other abstract models as tools that enable them to elaborate on their own ideas or findings and present them to others [15]. Young students should be encouraged to devise pictorial and simple graphical representations of the findings of their investigations and to use these models in developing their explanations of what occurred.
 
 More sophisticated types of models should increasingly be used across the grades, both in instruction and curriculum materials, as students progress through their science education. The quality of a student-developed model will be highly dependent on prior knowledge and skill and also on the student’s understanding of the system being modeled, so students should be expected to refine their models as their understanding develops. Curricula will need to stress the role of models explicitly and provide students with modeling tools (e.g., Model-It, agent-based modeling such as NetLogo, spreadsheet models), so that students come to value this core practice and develop a level of facility in constructing and applying appropriate models.
 
-Practice 3
+** Practice 3
 
 Planning and Carrying Out Investigations
 
@@ -717,7 +702,7 @@ Planning for controls is an important part of the design of an investigation. In
 
 Decisions must also be made about what measurements should be taken, the level of accuracy required, and the kinds of instrumentation best suited to making such measurements. As in other forms of inquiry, the key issue is one of precision—the goal is to measure the variable as accurately as possible and reduce sources of error. The investigator must therefore decide what constitutes a sufficient level of precision and what techniques can be used to reduce both random and systematic error.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -731,7 +716,7 @@ By grade 12, students should be able to
 
 - Consider possible confounding variables or effects and ensure that the investigation’s design has controlled for them.
 
-PROGRESSION
+*** PROGRESSION
 
 Students need opportunities to design investigations so that they can learn the importance of such decisions as what to measure, what to keep constant, and how to select or construct data collection instruments that are appropriate to the needs of an inquiry. They also need experiences that help them recognize that the laboratory is not the sole domain for legitimate scientific inquiry and that, for many scientists (e.g., earth scientists, ethologists, ecologists), the “laboratory” is the natural world where experiments are conducted and data are collected in the field.
 
@@ -741,7 +726,7 @@ Students should have opportunities to plan and carry out several different kinds
 
 Older students should be asked to develop a hypothesis that predicts a particular and stable outcome and to explain their reasoning and justify their choice. By high school, any hypothesis should be based on a well-developed model or theory. In addition, students should be able to recognize that it is not always possible to control variables and that other methods can be used in such cases—for example, looking for correlations (with the understanding that correlations do not necessarily imply causality).
 
-Practice 4
+** Practice 4
 
 Analyzing and Interpreting Data
 
@@ -755,7 +740,7 @@ Spreadsheets and databases provide useful ways of organizing data, especially la
 
 Students need opportunities to analyze large data sets and identify correlations. Increasingly, such data sets—involving temperature, pollution levels, and other scientific measurements—are available on the Internet. Moreover, information technology enables the capture of data beyond the classroom at all hours of the day. Such data sets extend the range of students’ experiences and help to illuminate this important practice of analyzing and interpreting data.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -771,7 +756,7 @@ By grade 12, students should be able to
 
 - Collect data from physical models and analyze the performance of a design under a range of conditions.
 
-PROGRESSION
+*** PROGRESSION
 
 At the elementary level, students need support to recognize the need to record observations—whether in drawings, words, or numbers—and to share them with others. As they engage in scientific inquiry more deeply, they should begin to collect categorical or numerical data for presentation in forms that facilitate interpretation, such as tables and graphs. When feasible, computers and other digital tools should be introduced as a means of enabling this practice.
 
@@ -781,25 +766,17 @@ As students progress through various science classes in high school and their in
 
 Students should be expected to use some of these same techniques in engineering as well. When they do so, it is important that they are made cognizant of the purpose of the exercise—that any data they collect and analyze are intended to help validate or improve a design or decide on an optimal solution.
 
-Practice 5
+** Practice 5
 
 Using Mathematics and Computational Thinking
 
 Mathematics and computational tools are central to science and engineering. Mathematics enables the numerical representation of variables, the symbolic representation of relationships between physical entities, and the prediction of outcomes. Mathematics provides powerful models for describing and predicting such phenomena as atomic structure, gravitational forces, and quantum mechanics.
 
-
-
 Since the mid-20th century, computational theories, information and computer technologies, and algorithms have revolutionized virtually all scientific and engineering fields. These tools and strategies allow scientists and engineers to collect and analyze large data sets, search for distinctive patterns, and identify relationships and significant features in ways that were previously impossible. They also provide powerful new techniques for employing mathematics to model complex phenomena—for example, the circulation of carbon dioxide in the atmosphere and ocean.
 
 Mathematics and computation can be powerful tools when brought to bear in a scientific investigation. Mathematics serves pragmatic functions as a tool—both a communicative function, as one of the languages of science, and a structural function, which allows for logical deduction. Mathematics enables ideas to be expressed in a precise form and enables the identification of new ideas about the physical world. For example, the concept of the equivalence of mass and energy emerged from the mathematical analysis conducted by Einstein, based on the premises of special relativity. The contemporary understanding of electromagnetic waves emerged from Maxwell’s mathematical analysis of the behavior of electric and magnetic fields. Modern theoretical physics is so heavily imbued with mathematics that it would make no sense to try to divide it into mathematical and nonmathematical parts. In much of modern science, predictions and inferences have a probabilistic nature, so understanding the mathematics of probability and of statistically derived inferences is an important part of understanding science.
 
-Computational tools enhance the power of mathematics by enabling calculations that cannot be carried out analytically. For example, they allow the development of simulations, which combine mathematical representations of
-
-Page 65
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Increasing students’ familiarity with the role of mathematics in science is central to developing a deeper understanding of how science works.
-
-multiple underlying phenomena to model the dynamics of a complex system. Computational methods are also potent tools for visually representing data, and they can show the results of calculations or simulations in ways that allow the exploration of patterns.
+Computational tools enhance the power of mathematics by enabling calculations that cannot be carried out analytically. For example, they allow the development of simulations, which combine mathematical representations of multiple underlying phenomena to model the dynamics of a complex system. Computational methods are also potent tools for visually representing data, and they can show the results of calculations or simulations in ways that allow the exploration of patterns.
 
 Engineering, too, involves mathematical and computational skills. For example, structural engineers create mathematical models of bridge and building designs, based on physical laws, to test their performance, probe their structural limits, and assess whether they can be completed within acceptable budgets. Virtually any engineering design raises issues that require computation for their resolution.
 
@@ -807,7 +784,7 @@ Although there are differences in how mathematics and computational thinking are
 
 Mathematics (including statistics) and computational tools are essential for data analysis, especially for large data sets. The abilities to view data from different perspectives and with different graphical representations, to test relationships between variables, and to explore the interplay of diverse external conditions all require mathematical skills that are enhanced and extended with computational skills.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -821,7 +798,7 @@ By grade 12, students should be able to
 
 - Use grade-level-appropriate understanding of mathematics and statistics in analyzing data.
 
-PROGRESSION
+*** PROGRESSION
 
 Increasing students’ familiarity with the role of mathematics in science is central to developing a deeper understanding of how science works. As soon as students learn to count, they can begin using numbers to find or describe patterns in nature. At appropriate grade levels, they should learn to use such instruments as rulers, protractors, and thermometers for the measurement of variables that are best represented by a continuous numerical scale, to apply mathematics to interpolate values, and to identify features—such as maximum, minimum, range, average, and median—of simple data sets.
 
@@ -829,7 +806,7 @@ A significant advance comes when relationships are expressed using equalities fi
 
 Students should thus be encouraged to explore the use of computers for data analysis, using simple data sets, at an early age. For example, they could use spreadsheets to record data and then perform simple and recurring calculations from those data, such as the calculation of average speed from measurements of positions at multiple times. Later work should introduce them to the use of mathematical relationships to build simple computer models, using appropriate supporting programs or information and computer technology tools. As students progress in their understanding of mathematics and computation, at every level the science classroom should be a place where these tools are progressively exploited.
 
-Practice 6
+** Practice 6
 
 Constructing Explanations and Designing Solutions
 
@@ -847,7 +824,7 @@ Because scientists achieve their own understanding by building theories and theo
 
 In engineering, the goal is a design rather than an explanation. The process of developing a design is iterative and systematic, as is the process of developing an explanation or a theory in science. Engineers’ activities, however, have elements that are distinct from those of scientists. These elements include specifying constraints and criteria for desired qualities of the solution, developing a design plan, producing and testing models or prototypes, selecting among alternative design features to optimize the achievement of design criteria, and refining design ideas based on the performance of a prototype or simulation.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -869,7 +846,7 @@ In their experience of engineering, students should have the opportunity to
 
 - Evaluate and critique competing design solutions based on jointly developed and agreed-on design criteria.
 
-PROGRESSION FOR EXPLANATION
+*** PROGRESSION FOR EXPLANATION
 
 Early in their science education, students need opportunities to engage in constructing and critiquing explanations. They should be encouraged to develop explanations of what they observe when conducting their own investigations and to evaluate their own and others’ explanations for consistency with the evidence. For example, observations of the owl pellets they dissect should lead them to produce an explanation of owls’ eating habits based on inferences made from what they find.
 
@@ -877,7 +854,7 @@ As students’ knowledge develops, they can begin to identify and isolate variab
 
 By the middle grades, students recognize that many of the explanations of science rely on models or representations of entities that are too small to see or too large to visualize. For example, explaining why the temperature of water does not increase beyond 100°C when heated requires students to envisage water as consisting of microscopic particles and that the energy provided by heating can allow fast-moving particles to escape despite the force of attraction holding the particles together. In the later stages of their education, students should also progress to using mathematics or simulations to construct an explanation for a phenomenon.
 
-PROGRESSION FOR DESIGN
+*** PROGRESSION FOR DESIGN
 
 In some ways, children are natural engineers. They spontaneously build sand castles, dollhouses, and hamster enclosures, and they use a variety of tools and materials for their own playful purposes. Thus a common elementary school activity is to challenge children to use tools and materials provided in class to solve a specific challenge, such as constructing a bridge from paper and tape and testing it until failure occurs. Children’s capabilities to design structures can then be enhanced by having them pay attention to points of failure and asking them to create and test redesigns of the bridge so that it is stronger. Furthermore, design activities should not be limited just to structural engineering but should also include projects that reflect other areas of engineering, such as the need to design a traffic pattern for the school parking lot or a layout for planting a school garden box.
 
@@ -885,7 +862,7 @@ In middle school, it is especially beneficial to engage students in engineering 
 
 At the high school level, students can undertake more complex engineering design projects related to major local, national or global issues. Increased emphasis should be placed on researching the nature of the given problems, on reviewing others’ proposed solutions, on weighing the strengths and weaknesses of various alternatives, and on discerning possibly unanticipated effects.
 
-Practice 7
+** Practice 7
 
 Engaging in Argument from Evidence
 
@@ -897,7 +874,7 @@ The knowledge and ability to detect “bad science” [29, 30] are requirements 
 
 In engineering, reasoning and argument are essential to finding the best possible solution to a problem. At an early design stage, competing ideas must be compared (and possibly combined) to achieve an initial design, and the choices are made through argumentation about the merits of the various ideas pertinent to the design goals. At a later stage in the design process, engineers test their potential solution, collect data, and modify their design in an iterative manner. The results of such efforts are often presented as evidence to argue about the strengths and weaknesses of a particular design. Although the forms of argumentation are similar, the criteria employed in engineering are often quite different from those of science. For example, engineers might use cost-benefit analysis, an analysis of risk, an appeal to aesthetics, or predictions about market reception to justify why one design is better than another—or why an entirely different course of action should be followed.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -915,7 +892,7 @@ By grade 12, students should be able to
 
 - Read media reports of science or technology in a critical manner so as to identify their strengths and weaknesses.
 
-PROGRESSION
+*** PROGRESSION
 
 The study of science and engineering should produce a sense of the process of argument necessary for advancing and defending a new idea or an explanation of a phenomenon and the norms for conducting such arguments. In that spirit, students should argue for the explanations they construct, defend their interpretations of the associated data, and advocate for the designs they propose. Meanwhile, they should learn how to evaluate critically the scientific arguments of others and present counterarguments. Learning to argue scientifically offers students not only an opportunity to use their scientific knowledge in justifying an explanation and in identifying the weaknesses in others’ arguments but also to build their own knowledge and understanding. Constructing and critiquing arguments are both a core process of science and one that supports science education, as research suggests that interaction with others is the most cognitively effective way of learning [31-33].
 
@@ -923,7 +900,7 @@ Young students can begin by constructing an argument for their own interpretatio
 
 Students should begin learning to critique by asking questions about their own findings and those of others. Later, they should be expected to identify possible weaknesses in either data or an argument and explain why their criticism is justified. As they become more adept at arguing and critiquing, they should be introduced to the language needed to talk about argument, such as claim, reason, data, etc. Exploration of historical episodes in science can provide opportunities for students to identify the ideas, evidence, and arguments of professional scientists. In so doing, they should be encouraged to recognize the criteria used to judge claims for new knowledge and the formal means by which scientific ideas are evaluated today. In particular, they should see how the practice of peer review and independent verification of claimed experimental results help to maintain objectivity and trust in science.
 
-Practice 8
+*** Practice 8
 
 Obtaining, Evaluating, and Communicating Information
 
@@ -937,15 +914,14 @@ Communicating in written or spoken form is another fundamental practice of scien
 
 *The term “text” is used here to refer to any form of communication, from printed text to video productions.
 
-Page 75
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+
 in the scientific community, learning how to produce scientific texts is as essential to developing an understanding of science as learning how to draw is to appreciating the skill of the visual artist. Indeed, the new Common Core State Standards for English Language Arts & Literacy in History/Social Studies, Science, and Technical Subjects [39] recognize that reading and writing skills are essential to science; the formal inclusion in this framework of this science practice reinforces and expands on that view. Science simply cannot advance if scientists are unable to communicate their findings clearly and persuasively. Communication occurs in a variety of formal venues, including peer-reviewed journals, books, conference presentations, and carefully constructed websites; it occurs as well through informal means, such as discussions, email messages, phone calls, and blogs. New technologies have extended communicative practices, enabling multidisciplinary collaborations across the globe that place even more emphasis on reading and writing. Increasingly, too, scientists are required to engage in dialogues with lay audiences about their work, which requires especially good communication skills.
 
 Being a critical consumer of science and the products of engineering, whether as a lay citizen or a practicing scientist or an engineer, also requires the ability to read or view reports about science in the press or on the Internet and to recognize the salient science, identify sources of error and methodological flaws, and distinguish observations from inferences, arguments from explanations, and claims from evidence. All of these are constructs learned from engaging in a critical discourse around texts.
 
 Engineering proceeds in a similar manner because engineers need to communicate ideas and find and exchange information—for example, about new techniques or new uses of existing tools and materials. As in science, engineering communication involves not just written and spoken language; many engineering ideas are best communicated through sketches, diagrams, graphs, models, and products. Also in wide use are handbooks, specific to particular engineering fields, that provide detailed information, often in tabular form, on how best to formulate design solutions to commonly encountered engineering tasks. Knowing how to seek and use such informational resources is an important part of the engineer’s skill set.
 
-GOALS
+*** GOALS
 
 By grade 12, students should be able to
 
@@ -959,19 +935,13 @@ Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." Natio
 
 - Engage in a critical reading of primary scientific literature (adapted for classroom use) or of media reports of science and discuss the validity and reliability of the data, hypotheses, and conclusions.
 
-PROGRESSION
+*** PROGRESSION
 
 Any education in science and engineering needs to develop students’ ability to read and produce domain-specific text. As such, every science or engineering lesson is in part a language lesson, particularly reading and producing the genres of texts that are intrinsic to science and engineering.
 
 Students need sustained practice and support to develop the ability to extract the meaning of scientific text from books, media reports, and other forms of scientific communication because the form of this text is initially unfamiliar—expository rather than narrative, often linguistically dense, and reliant on precise logical flows. Students should be able to interpret meaning from text, to produce text in which written language and diagrams are used to express scientific ideas, and to engage in extended discussion about those ideas.
 
-From the very start of their science education, students should be asked to engage in the communication of science, especially regarding the investigations they are conducting and the observations they are making. Careful description of observations and clear statement of ideas, with the ability to both refine a statement in response to questions and to ask questions of others to achieve clarification of what is being said begin at the earliest grades. Beginning in upper elementary and middle school, the ability to interpret written materials becomes more important. Early work on reading science texts should also include explicit instruction and practice in interpreting tables, diagrams, and charts and coordinating information conveyed by them with information in written text. Throughout their science education, students are continually introduced to new terms, and the meanings of those terms can be learned only through opportunities to use and apply them in their specific contexts. Not only must students learn technical terms but also more general academic language, such as “analyze” or “correlation,” which are not part of most students’ everyday vocabulary and thus need specific elaboration if they are to make sense of
-
-Page 77
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-From the very start of their science education, students should be asked to engage in the communication of science, especially regarding the investigations they are conducting and the observations they are making.
-
-scientific text. It follows that to master the reading of scientific material, students need opportunities to engage with such text and to identify its major features; they cannot be expected simply to apply reading skills learned elsewhere to master this unfamiliar genre effectively.
+From the very start of their science education, students should be asked to engage in the communication of science, especially regarding the investigations they are conducting and the observations they are making. Careful description of observations and clear statement of ideas, with the ability to both refine a statement in response to questions and to ask questions of others to achieve clarification of what is being said begin at the earliest grades. Beginning in upper elementary and middle school, the ability to interpret written materials becomes more important. Early work on reading science texts should also include explicit instruction and practice in interpreting tables, diagrams, and charts and coordinating information conveyed by them with information in written text. Throughout their science education, students are continually introduced to new terms, and the meanings of those terms can be learned only through opportunities to use and apply them in their specific contexts. Not only must students learn technical terms but also more general academic language, such as “analyze” or “correlation,” which are not part of most students’ everyday vocabulary and thus need specific elaboration if they are to make sense of scientific text. It follows that to master the reading of scientific material, students need opportunities to engage with such text and to identify its major features; they cannot be expected simply to apply reading skills learned elsewhere to master this unfamiliar genre effectively.
 
 Students should write accounts of their work, using journals to record observations, thoughts, ideas, and models. They should be encouraged to create diagrams and to represent data and observations with plots and tables, as well as with written text, in these journals. They should also begin to produce reports or posters that present their work to others. As students begin to read and write more texts, the particular genres of scientific text—a report of an investigation, an explanation with supporting argumentation, an experimental procedure—will need to be introduced and their purpose explored. Furthermore, students should have opportunities to engage in discussion about observations and explanations and to make oral presentations of their results and conclusions as well as to engage in appropriate discourse with other students by asking questions and discussing issues raised in such presentations. Because the spoken language of such discussions and presentations is as far from their everyday language as scientific text is from a novel, the development both of written and spoken scientific explanation/argumentation needs to proceed in parallel.
 
@@ -979,21 +949,15 @@ In high school, these practices should be further developed by providing student
 
 In engineering, students likewise need opportunities to communicate ideas using appropriate combinations of sketches, models, and language. They should also create drawings to test concepts and communicate detailed plans; explain and critique models of various sorts, including scale models and prototypes; and present the results of simulations, not only regarding the planning and development stages but also to make compelling presentations of their ultimate solutions.
 
-Page 78
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFLECTING ON THE PRACTICES
+** REFLECTING ON THE PRACTICES
 
 Science has been enormously successful in extending humanity’s knowledge of the world and, indeed transforming it. Understanding how science has achieved this success and the techniques that it uses is an essential part of any science education. Although there is no universal agreement about teaching the nature of science, there is a strong consensus about characteristics of the scientific enterprise that should be understood by an educated citizen [41-43]. For example, the notion that there is a single scientific method of observation, hypothesis, deduction, and conclusion—a myth perpetuated to this day by many textbooks—is fundamentally wrong [44]. Scientists do use deductive reasoning, but they also search for patterns, classify different objects, make generalizations from repeated observations, and engage in a process of making inferences as to what might be the best explanation. Thus the picture of scientific reasoning is richer, more complex, and more diverse than the image of a linear and unitary scientific method would suggest [45].
 
-What engages all scientists, however, is a process of critique and argumentation. Because they examine each other’s ideas and look for flaws, controversy and debate among scientists are normal occurrences, neither exceptional nor extraordinary. Moreover, science has established a formal mechanism of peer review for establishing the credibility of any individual scientist’s work. The ideas that survive this process of review and criticism are the ones that become well established in the scientific community.
+What engages /all/ scientists, however, is a process of critique and argumentation. Because they examine each other’s ideas and look for flaws, controversy and debate among scientists are normal occurrences, neither exceptional nor extraordinary. Moreover, science has established a formal mechanism of peer review for establishing the credibility of any individual scientist’s work. The ideas that survive this process of review and criticism are the ones that become well established in the scientific community.
 
 Our view is that the opportunity for students to learn the basic set of practices outlined in this chapter is also an opportunity to have them stand back and reflect on how these practices contribute to the accumulation of scientific knowledge. For example, students need to see that the construction of models is a major means of acquiring new understanding; that these models identify key features and are akin to a map, rather than a literal representation of reality [13]; and that the great achievement of science is a core set of explanatory theories that have wide application [46].
 
-Understanding how science functions requires a synthesis of content knowledge, procedural knowledge, and epistemic knowledge. Procedural knowledge refers to the methods that scientists use to ensure that their findings are valid and reliable. It includes an understanding of the importance and appropriate use of controls, double-blind trials, and other procedures (such as methods to reduce error) used by science. As such, much of it is specific to the domain
-
-Page 79
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-and can only be learned within science. Procedural knowledge has also been called “concepts of evidence” [47].
+Understanding how science functions requires a synthesis of content knowledge, procedural knowledge, and epistemic knowledge. Procedural knowledge refers to the methods that scientists use to ensure that their findings are valid and reliable. It includes an understanding of the importance and appropriate use of controls, double-blind trials, and other procedures (such as methods to reduce error) used by science. As such, much of it is specific to the domain and can only be learned within science. Procedural knowledge has also been called “concepts of evidence” [47].
 
 Epistemic knowledge is knowledge of the constructs and values that are intrinsic to science. Students need to understand what is meant, for example, by an observation, a hypothesis, an inference, a model, a theory, or a claim and be able to readily distinguish between them. An education in science should show that new scientific ideas are acts of imagination, commonly created these days through collaborative efforts of groups of scientists whose critiques and arguments are fundamental to establishing which ideas are worthy of pursuing further. Ideas often survive because they are coherent with what is already known, and they either explain the unexplained, explain more observations, or explain in a simpler and more elegant manner.
 
@@ -1100,9 +1064,12 @@ National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for
 
 * 4 Dimension 2 CROSSCUTTING CONCEPTS
 
+#+begin_quote
+
 Some important themes pervade science, mathematics, and technology and appear over and over again, whether we are looking at an ancient civilization, the human body, or a comet. They are ideas that transcend disciplinary boundaries and prove fruitful in explanation, in theory, in observation, and in design.
 
 —American Association for the Advancement of Science [1].
+#+end_quote
 
 In this chapter, we describe concepts that bridge disciplinary boundaries, having explanatory value throughout much of science and engineering. These crosscutting concepts were selected for their value across the sciences and in engineering. These concepts help provide students with an organizational framework for connecting knowledge from the various disciplines into a coherent and scientifically based view of the world.
 
@@ -1114,19 +1081,19 @@ Although we do not specify grade band endpoints for the crosscutting concepts, w
 
 The committee identified seven crosscutting scientific and engineering concepts:
 
-1. Patterns. Observed patterns of forms and events guide organization and classification, and they prompt questions about relationships and the factors that influence them.
+1. /Patterns/. Observed patterns of forms and events guide organization and classification, and they prompt questions about relationships and the factors that influence them.
 
-2. Cause and effect: Mechanism and explanation. Events have causes, sometimes simple, sometimes multifaceted. A major activity of science is investigating and explaining causal relationships and the mechanisms by which they are mediated. Such mechanisms can then be tested across given contexts and used to predict and explain events in new contexts.
+2. /Cause and effect: Mechanism and explanation/. Events have causes, sometimes simple, sometimes multifaceted. A major activity of science is investigating and explaining causal relationships and the mechanisms by which they are mediated. Such mechanisms can then be tested across given contexts and used to predict and explain events in new contexts.
 
-3. Scale, proportion, and quantity. In considering phenomena, it is critical to recognize what is relevant at different measures of size, time, and energy and to recognize how changes in scale, proportion, or quantity affect a system’s structure or performance.
+3. /Scale, proportion, and quantity/. In considering phenomena, it is critical to recognize what is relevant at different measures of size, time, and energy and to recognize how changes in scale, proportion, or quantity affect a system’s structure or performance.
 
-4. Systems and system models. Defining the system under study—specifying its boundaries and making explicit a model of that system—provides tools for understanding and testing ideas that are applicable throughout science and engineering.
+4. /Systems and system models/. Defining the system under study—specifying its boundaries and making explicit a model of that system—provides tools for understanding and testing ideas that are applicable throughout science and engineering.
 
-5. Energy and matter: Flows, cycles, and conservation. Tracking fluxes of energy and matter into, out of, and within systems helps one understand the systems’ possibilities and limitations.
+5. /Energy and matter: Flows, cycles, and conservation/. Tracking fluxes of energy and matter into, out of, and within systems helps one understand the systems’ possibilities and limitations.
 
-6. Structure and function. The way in which an object or living thing is shaped and its substructure determine many of its properties and functions.
+6. /Structure and function/. The way in which an object or living thing is shaped and its substructure determine many of its properties and functions.
 
-7. Stability and change. For natural and built systems alike, conditions of stability and determinants of rates of change or evolution of a system are critical elements of study.
+7. /Stability and change/. For natural and built systems alike, conditions of stability and determinants of rates of change or evolution of a system are critical elements of study.
 
 This set of crosscutting concepts begins with two concepts that are fundamental to the nature of science: that observed patterns can be explained and that science investigates cause-and-effect relationships by seeking the mechanisms that underlie them.
 
@@ -1136,11 +1103,9 @@ The next four concepts—systems and system models, energy and matter flows, str
 
 The set of crosscutting concepts defined here is similar to those that appear in other standards documents, in which they have been called “unifying concepts” or “common themes” [2-4]. Regardless of the labels or organizational schemes used in these documents, all of them stress that it is important for students to come to recognize the concepts common to so many areas of science and engineering.
 
-Patterns
+*** Patterns
 
 Patterns exist everywhere—in regularly occurring shapes or structures and in repeating events and relationships. For example, patterns are discernible in the symmetry of flowers and snowflakes, the cycling of the seasons, and the repeated base pairs of DNA. Noticing patterns is often a first step to organizing and asking scientific questions about why and how the patterns occur.
-
-
 
 One major use of pattern recognition is in classification, which depends on careful observation of similarities and differences; objects can be classified into groups on the basis of similarities of visible or microscopic features or on the basis of similarities of function. Such classification is useful in codifying relationships and organizing a multitude of objects or processes into a limited number of groups. Patterns of similarity and difference and the resulting classifications may change, depending on the scale at which a phenomenon is being observed. For example, isotopes of a given element are different—they contain different numbers of neutrons—but from the perspective of chemistry they can be classified as equivalent because they have identical patterns of chemical interaction. Once patterns and variations have been noted, they lead to questions; Scientists seek explanations for observed patterns and for the similarity and diversity within them. Engineers often look for and analyze patterns, too.
 
@@ -1148,13 +1113,13 @@ scientists seek explanations for observed patterns and for the similarity and di
 
 The ways in which data are represented can facilitate pattern recognition and lead to the development of a mathematical representation, which can then be used as a tool in seeking an underlying explanation for what causes the pattern to occur. For example, biologists studying changes in population abundance of several different species in an ecosystem can notice the correlations between increases and decreases for different species by plotting all of them on the same graph and can eventually find a mathematical expression of the interdependences and food-web relationships that cause these patterns.
 
-Progression
+**** Progression
 
 Human beings are good at recognizing patterns; indeed, young children begin to recognize patterns in their own lives well before coming to school. They observe, for example, that the sun and the moon follow different patterns of appearance in the sky. Once they are students, it is important for them to develop ways to recognize, classify, and record patterns in the phenomena they observe. For example, elementary students can describe and predict the patterns in the seasons of the year; they can observe and record patterns in the similarities and differences between parents and their offspring. Similarly, they can investigate the characteristics that allow classification of animal types (e.g., mammals, fish, insects), of plants (e.g., trees, shrubs, grasses), or of materials (e.g., wood, rock, metal, plastic).
 
 These classifications will become more detailed and closer to scientific classifications in the upper elementary grades, when students should also begin to analyze patterns in rates of change—for example, the growth rates of plants under different conditions. By middle school, students can begin to relate patterns to the nature of microscopic and atomic-level structure—for example, they may note that chemical molecules contain particular ratios of different atoms. By high school, students should recognize that different patterns may be observed at each of the scales at which a system is studied. Thus classifications used at one scale may fail or need revision when information from smaller or larger scales is introduced (e.g., classifications based on DNA comparisons versus those based on visible characteristics).
 
-Cause and Effect: Mechanism and Prediction
+*** Cause and Effect: Mechanism and Prediction
 
 Many of the most compelling and productive questions in science are about why or how something happens. Any tentative answer, or “hypothesis,” that A causes B requires a model for the chain of interactions that connect A and B. For example, the notion that diseases can be transmitted by a person’s touch was initially treated with skepticism by the medical profession for lack of a plausible mechanism. Today infectious diseases are well understood as being transmitted by the passing of microscopic organisms (bacteria or viruses) between an infected person and another. A major activity of science is to uncover such causal connections, often with the hope that understanding the mechanisms will enable predictions and, in the case of infectious diseases, the design of preventive measures, treatments, and cures.
 
@@ -1170,13 +1135,13 @@ In engineering, the goal is to design a system to cause a desired effect, so cau
 
 One goal of instruction about cause and effect is to encourage students to see events in the world as having understandable causes, even when these causes are beyond human control. The ability to distinguish between scientific causal claims and nonscientific causal claims is also an important goal.
 
-Progression
+**** Progression
 
 In the earliest grades, as students begin to look for and analyze patterns—whether in their observations of the world or in the relationships between different quantities in data (e.g., the sizes of plants over time)—they can also begin to consider what might be causing these patterns and relationships and design tests that gather more evidence to support or refute their ideas. By the upper elementary grades, students should have developed the habit of routinely asking about cause-and-effect relationships in the systems they are studying, particularly when something occurs that is, for them, unexpected. The questions “How did that happen?” or “Why did that happen?” should move toward “What mechanisms caused that to happen?” and “What conditions were critical for that to happen?”
 
 In middle and high school, argumentation starting from students’ own explanations of cause and effect can help them appreciate standard scientific theories that explain the causal mechanisms in the systems under study. Strategies for this type of instruction include asking students to argue from evidence when attributing an observed phenomenon to a specific cause. For example, students exploring why the population of a given species is shrinking will look for evidence in the ecosystem of factors that lead to food shortages, overpredation, or other factors in the habitat related to survival; they will provide an argument for how these and other observed changes affect the species of interest.
 
-Scale, Proportion, and Quantity
+*** Scale, Proportion, and Quantity
 
 In thinking scientifically about systems and processes, it is essential to recognize that they vary in size (e.g., cells, whales, galaxies), in time span (e.g., nanoseconds, hours, millennia), in the amount of energy flowing through them (e.g., lightbulbs, power grids, the sun), and in the relationships between the scales of these different quantities. The understanding of relative magnitude is only a starting point. As noted in Benchmarks for Science Literacy, “The large idea is that the way in which things work may change with scale. Different aspects of nature change at different rates with changes in scale, and so the relationships among them change, too” [4]. Appropriate understanding of scale relationships is critical as well to engineering—no structure could be conceived, much less constructed, without the engineer’s precise sense of scale.
 
@@ -1200,7 +1165,7 @@ Well-designed instruction is needed if students are to assign meaning to the typ
 
 As students deepen their understanding of algebraic thinking, they should be able to apply it to examine their scientific data to predict the effect of a change in one variable on another, for example, or to appreciate the difference between linear growth and exponential growth. As their thinking advances, so too should their ability to recognize and apply more complex mathematical and statistical relationships in science. A sense of numerical quantity is an important part of the general “numeracy” (mathematics literacy) that is needed to interpret such relationships.
 
-Systems and System Models
+*** Systems and System Models
 
 As noted in the National Science Education Standards, “The natural and designed world is complex; it is too large and complicated to investigate and comprehend all at once. Scientists and students learn to define small portions for the convenience of investigation. The units of investigations can be referred to as ‘systems.’ A system is an organized group of related objects or components that form a whole. Systems can consist, for example, of organisms, machines, fundamental particles, galaxies, ideas, and numbers. Systems have boundaries, components, resources, flow, and feedback” [2].
 
@@ -1226,7 +1191,7 @@ Instruction should also include discussion of the interactions within a system. 
 
 Modeling is also a tool that students can use in gauging their own knowledge and clarifying their questions about a system. Student-developed models may reveal problems or progress in their conceptions of the system, just as scientists’ models do. Teaching students to explicitly craft and present their models in diagrams, words, and, eventually, in mathematical relationships serves three purposes. It supports them in clarifying their ideas and explanations and in considering any inherent contradictions; it allows other students the opportunity to critique and suggest revisions for the model; and it offers the teacher insights into those aspects of each student’s understanding that are well founded and those that could benefit from further instructional attention. Likewise in engineering projects, developing systems thinking and system models supports critical steps in developing, sharing, testing, and refining design ideas.
 
-Energy and Matter: Flows, Cycles, and Conservation
+*** Energy and Matter: Flows, Cycles, and Conservation
 
 One of the great achievements of science is the recognition that, in any system, certain conserved quantities can change only through transfers into or out of the system. Such laws of conservation provide limits on what can occur in a system, whether human built or natural. This section focuses on two such quantities,
 
@@ -1248,7 +1213,7 @@ Clearly, incorrect beliefs—such as the perception that food or fuel is a form 
 
 Matter transfers are less fraught in this respect, but the idea of atoms is not introduced with any specificity until middle school. Thus, at the level of grades 3-5, matter flows and cycles can be tracked only in terms of the weight of the substances before and after a process occurs, such as sugar dissolving in water. Mass/weight distinctions and the idea of atoms and their conservation (except in nuclear processes) are taught in grades 6-8, with nuclear substructure and the related conservation laws for nuclear processes introduced in grades 9-12.
 
-Structure and Function
+*** Structure and Function
 
 As expressed by the National Research Council in 1996 and reiterated by the College Board in 2009, “Form and function are complementary aspects of objects, organisms, and systems in the natural and designed world…. Understanding of form and function applies to different levels of organization. Function can be explained in terms of form and form can be explained in terms of function” [2, 3].
 
@@ -1262,7 +1227,7 @@ Exploration of the relationship between structure and function can begin in the 
 
 As students develop their understanding of the relationships between structure and function, they should begin to apply this knowledge when investigating phenomena that are unfamiliar to them. They recognize that often the first step in deciphering how a system works is to examine in detail what it is made of and the shapes of its parts. In building something—say, a mechanical system—they likewise apply relationships of structure and function as critical elements of successful designs.
 
-Stability and Change
+*** Stability and Change
 
 “Much of science and mathematics has to do with understanding how change occurs in nature and in social and technological systems, and much of technology has to do with creating and controlling change,” according to the American Association for the Advancement of Science. “Constancy, often in the midst of change, is also the subject of intense study in science” [4].
 
@@ -1286,7 +1251,7 @@ For example, the stability of the book lying on the table depends on the fact th
 
 Understanding long-term changes—for example, the evolution of the diversity of species, the surface of Earth, or the structure of the universe—requires a sense of the requisite time scales for such changes to develop. Long time scales can be difficult for students to grasp, however. Part of their understanding should grow from an appreciation of how scientists investigate the nature of these processes—through the interplay of evidence and system modeling. Student-developed models that use comparative time scales can also be helpful; for example, if the history of Earth is scaled to 1 year (instead of the absolute measures in eons), students gain a more intuitive understanding of the relative durations of periods in the planet’s evolution.
 
-Progression
+**** Progression
 
 Even very young children begin to explore stability (as they build objects with blocks or climb on a wall) and change (as they note their own growth or that of a plant). The role of instruction in the early grades is to help students to develop some language for these concepts and apply it appropriately across multiple examples, so that they can ask such questions as “What could I change to make this balance better?” or “How fast did the plants grow?” One of the goals of discussion of stability and change in the elementary grades should be the recognition that it can be as important to ask why something does not change as why it does.
 
@@ -1294,7 +1259,7 @@ Likewise, students should come to recognize that both the regularities of a patt
 
 In middle school, as student’s understanding of matter progresses to the atomic scale, so too should their models and their explanations of stability and change. Furthermore, they can begin to appreciate more subtle or conditional situations and the need for feedback to maintain stability. At the high school level, students can model more complex systems and comprehend more subtle issues of stability or of sudden or gradual change over time. Students at this level should also recognize that much of science deals with constructing historical explanations of how things evolved to be the way they are today, which involves modeling rates of change and conditions under which the system is stable or changes gradually, as well as explanations of any sudden change.
 
-INTERCONNECTIONS BETWEEN CROSSCUTTING CONCEPTS AND DISCIPLINARY CORE IDEAS
+** INTERCONNECTIONS BETWEEN CROSSCUTTING CONCEPTS AND DISCIPLINARY CORE IDEAS
 
 Students’ understanding of these crosscutting concepts should be reinforced by repeated use of them in the context of instruction in the disciplinary core ideas presented in Chapters 5-8. In turn, the crosscutting concepts can provide a connective structure that supports students’ understanding of sciences as disciplines and that facilitates students’ comprehension of the phenomena under study in particular disciplines. Thus these crosscutting concepts should not be taught in isolation from the examples provided in the disciplinary context. Moreover, use of a common language for these concepts across disciplines will help students to recognize that the same concept is relevant across different contexts.
 
@@ -1310,7 +1275,7 @@ Students’ understanding of these crosscutting concepts should be reinforced by
 4. American Association for the Advancement of Science. (2009). Benchmarks for Science Literacy. Project 2061. Available: http://www.project2061.org/publications/bsl/online/index.php?txtRef=http%3A%2F%2Fwww%2Eproject2061%2Eorg%2Fpublications%2Fbsl%2Fdefault%2Ehtm%3FtxtRef%3D%26txtURIOld%3D%252Ftools%252Fbsl%252Fdefault%2Ehtm&txtURIOld=%2Fpublications%2Fbsl%2Fonline%2Fbolintro%2Ehtm [June 2011].
 National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://doi.org/10.17226/13165.
 
-* 5 Dimension 3 DISCIPLINARY CORE IDEAS—PHYSICAL SCIENCES
+* 5 [[https://www.nationalacademies.org/read/13165/chapter/9][Dimension 3 DISCIPLINARY CORE IDEAS—PHYSICAL SCIENCES]]
 
 Most systems or processes depend at some level on physical and chemical subprocesses that occur within it, whether the system in question is a star, Earth’s atmosphere, a river, a bicycle, the human brain, or a living cell. Large-scale systems often have emergent properties that cannot be explained on the basis of atomic-scale processes; nevertheless, to understand the physical and chemical basis of a system, one must ultimately consider the structure of matter at the atomic and subatomic scales to discover how it influences the system’s larger scale structures, properties, and functions. Similarly, understanding a process at any scale requires awareness of the interactions occurring—in terms of the forces between objects, the related energy transfers, and their consequences. In this way, the physical sciences—physics and chemistry—underlie all natural and humancreated phenomena, although other kinds of information transfers, such as those facilitated by the genetic code or communicated between organisms, may also be critical to understanding their behavior. An overarching goal for learning in the physical sciences, therefore, is to help students see that there are mechanisms of cause and effect in all systems and processes that can be understood through a common set of physical and chemical principles.
 
@@ -1360,13 +1325,11 @@ Each element has characteristic [chemical properties]. The [periodic table], a s
 
 The [substructure] of atoms determines how they combine and rearrange to form all of the world’s substances. [Electrical attractions] and [repulsions] between [charged particles] (i.e., [atomic nuclei] and [electrons]) in matter explain the structure of atoms and the [forces] between atoms that cause them to form [molecules] (via [chemical bonds]), which range in size from two to thousands of atoms (e.g., in biological molecules such as [proteins]). Atoms also combine due to these forces to form extended structures, such as [crystals] or [metals]. The varied properties (e.g., [hardness], [conductivity]) of the [materials] one encounters, both natural and manufactured, can be understood in terms of the atomic and molecular constituents present and the forces within and between them.
 
-
-
 Within matter, atoms and their constituents are constantly in motion. The arrangement and motion of atoms vary in characteristic ways, depending on the substance and its current state (e.g., solid, liquid). [Chemical composition], [temperature], and [pressure] affect such arrangements and [motions] of atoms, as well as the ways in which they [interact]. Under a given set of conditions, the state and some properties (e.g., [density], [elasticity], [viscosity]) are the same for different bulk quantities of a [substance], whereas other properties (e.g., [volume], [mass]) provide [measures] of the size of the sample at hand.
 
 Materials can be characterized by their [intensive] measureable properties. Different materials with different properties are suited to different uses. The ability to image and manipulate placement of individual atoms in tiny structures allows for the [design] of new types of materials with particular desired [functionality] (e.g., [plastics], [nanoparticles]). Moreover, the modern explanation of how particular atoms influence the properties of materials or molecules is critical to understanding the physical and chemical functioning of biological systems.
 
-Grade Band Endpoints for PS1.A
+**** Grade Band Endpoints for PS1.A
 
 *By the end of grade 2.* Different [kinds of matter] exist (e.g., [wood], [metal], [water]), and many of them can be either [solid] or [liquid], depending on [temperature]. Matter can be described and classified by its [observable properties] (e.g., [visual], [aural], [textural]), by its uses, and by whether it occurs naturally or is manufactured. Different properties are suited to different purposes. A great variety of objects can be built up from a small set of pieces (e.g., blocks, construction sets). Objects or samples of a substance can be [weighed], and their [size] can be described and measured. (Boundary: volume is introduced only for liquid measure.)
 
@@ -1376,7 +1339,7 @@ Grade Band Endpoints for PS1.A
 
 [Gases] and [liquids] are made of [molecules] or inert atoms that are moving about relative to each other. In a liquid, the [molecules] are constantly in contact with each other; in a gas, they are widely spaced except when they happen to collide. In a solid, atoms are closely spaced and [vibrate] in position but do not change relative locations. Solids may be formed from [molecules], or they may be extended structures with repeating subunits (e.g., crystals). The [changes of state] that occur with variations in [temperature] or [pressure] can be described and predicted using these models of matter. (Boundary: Predictions here are qualitative, not quantitative.)
 
-By the end of grade 12. Each [atom] has a [charged substructure] consisting of a [nucleus], which is made of [protons] and [neutrons], surrounded by [electrons]. The periodic table orders elements horizontally by the number of protons in the atom’s nucleus and places those with similar chemical properties in columns. The repeating patterns of this table reflect patterns of outer electron states. The structure and interactions of matter at the bulk scale are determined by electrical forces within and between atoms. Stable forms of matter are those in which the electric and magnetic field energy is minimized. A stable molecule has less energy, by an amount known as the binding energy, than the same set of atoms separated; one must provide at least this energy in order to take the molecule apart.
+*By the end of grade 12.* Each [atom] has a [charged substructure] consisting of a [nucleus], which is made of [protons] and [neutrons], surrounded by [electrons]. The periodic table orders elements horizontally by the number of protons in the atom’s nucleus and places those with similar chemical properties in columns. The repeating patterns of this table reflect patterns of outer electron states. The structure and interactions of matter at the bulk scale are determined by electrical forces within and between atoms. Stable forms of matter are those in which the electric and magnetic field energy is minimized. A stable molecule has less energy, by an amount known as the binding energy, than the same set of atoms separated; one must provide at least this energy in order to take the molecule apart.
 
 *** PS1.B: CHEMICAL REACTIONS
 
