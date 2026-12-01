@@ -376,7 +376,7 @@ The endpoints follow a common trend across the grades. In grades K-2, we choose 
 
 The progression for practices across the grades follows a similar pattern, with grades K-2 stressing observations and explanations related to direct experiences, grades 3-5 introducing simple models that help explain observable phenomena, and a transition to more abstract and more detailed models and explanations across the grades 6-8 and 9-12. The idea behind these choices is not that young children cannot reason abstractly or imagine unseen things but that their capacity to do so in a scientific context needs to be developed with opportunities presented over time. There is ample opportunity to develop scientific thinking, argumentation, and reasoning in the context of familiar phenomena in grades K-2, and that is the experience that will best support science learning across the grades.
 
-** ** REFERENCES
+** REFERENCES
 
 1. National Research Council. (2007). Taking Science to School: Learning and Teaching Science in Grades K-8. Committee on Science Learning, Kindergarten Through Eighth Grade. R.A. Duschl, H.A. Schweingruber, and A.W. Shouse (Eds.). Board on Science Education, Center for Education. Division of Behavioral and Social Sciences and Education. Washington, DC: The National Academies Press.
 
@@ -529,13 +529,7 @@ How Engineering and Science Differ
 
 Engineering and science are similar in that both involve creative processes, and neither uses just one method. And just as scientific investigation has been defined in different ways, engineering design has been described in various ways. However, there is widespread agreement on the broad outlines of the engineering design process [24, 25].
 
-Like scientific investigations, engineering design is both iterative and systematic. It is iterative in that each new version of the design is tested and then modified, based on what has been learned up to that point. It is systematic in that a number of characteristic steps must be undertaken. One step is identifying the problem and defining specifications and constraints. Another step is generating ideas for how to solve the problem; engineers often use research and group
-
-Page 47
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-
-sessions (e.g., “brainstorming”) to come up with a range of solutions and design alternatives for further development. Yet another step is the testing of potential solutions through the building and testing of physical or mathematical models and prototypes, all of which provide valuable data that cannot be obtained in any other way. With data in hand, the engineer can analyze how well the various solutions meet the given specifications and constraints and then evaluate what is needed to improve the leading design or devise a better one.
+Like scientific investigations, engineering design is both iterative and systematic. It is iterative in that each new version of the design is tested and then modified, based on what has been learned up to that point. It is systematic in that a number of characteristic steps must be undertaken. One step is identifying the problem and defining specifications and constraints. Another step is generating ideas for how to solve the problem; engineers often use research and group sessions (e.g., “brainstorming”) to come up with a range of solutions and design alternatives for further development. Yet another step is the testing of potential solutions through the building and testing of physical or mathematical models and prototypes, all of which provide valuable data that cannot be obtained in any other way. With data in hand, the engineer can analyze how well the various solutions meet the given specifications and constraints and then evaluate what is needed to improve the leading design or devise a better one.
 
 In contrast, scientific studies may or may not be driven by any immediate practical application. On one hand, certain kinds of scientific research, such as that which led to Pasteur’s fundamental contributions to the germ theory of disease, were undertaken for practical purposes and resulted in important new technologies, including vaccination for anthrax and rabies and the pasteurization of milk to prevent spoilage. On the other hand, many scientific studies, such as the search for the planets orbiting distant stars, are driven by curiosity and undertaken with the aim of answering a question about the world or understanding an observed pattern. For science, developing such an explanation constitutes success in and of itself, regardless of whether it has an immediate practical application; the goal of science is to develop a set of coherent and mutually consistent theoretical descriptions of the world that can provide explanations over a wide range of phenomena, For engineering, however, success is measured by the extent to which a human need or want has been addressed.
 
@@ -571,52 +565,59 @@ DISTINGUISHING PRACTICES IN SCIENCE FROM THOSE IN ENGINEERING
 
 1. Asking Questions and Defining Problems
 
-Science begins with a question about a phenomenon, such as “Why is the sky blue?” or “What causes cancer?,” and seeks to develop theories that can provide explanatory answers to such questions. A basic practice of the scientist is formulating empirically answerable questions about phenomena, establishing what is already known, and determining what questions have yet to be satisfactorily answered.	 	Engineering begins with a problem, need, or desire that suggests an engineering problem that needs to be solved. A societal problem such as reducing the nation’s dependence on fossil fuels may engender a variety of engineering problems, such as designing more efficient transportation systems, or alternative power generation devices such as improved solar cells. Engineers ask questions to define the engineering problem, determine criteria for a successful solution, and identify constraints.
+Science begins with a question about a phenomenon, such as “Why is the sky blue?” or “What causes cancer?,” and seeks to develop theories that can provide explanatory answers to such questions. A basic practice of the scientist is formulating empirically answerable questions about phenomena, establishing what is already known, and determining what questions have yet to be satisfactorily answered.	 	
+
+Engineering begins with a problem, need, or desire that suggests an engineering problem that needs to be solved. A societal problem such as reducing the nation’s dependence on fossil fuels may engender a variety of engineering problems, such as designing more efficient transportation systems, or alternative power generation devices such as improved solar cells. Engineers ask questions to define the engineering problem, determine criteria for a successful solution, and identify constraints.
 
 
 2. Developing and Using Models
 
-Science often involves the construction and use of a wide variety of models and simulations to help develop explanations about natural phenomena. Models make it possible to go beyond observables and imagine a world not yet seen. Models enable predictions of the form “if … then … therefore” to be made in order to test hypothetical explanations.	 	Engineering makes use of models and simulations to analyze existing systems so as to see where flaws might occur or to test possible solutions to a new problem. Engineers also call on models of various sorts to test proposed systems and to recognize the strengths and limitations of their designs.
+Science often involves the construction and use of a wide variety of models and simulations to help develop explanations about natural phenomena. Models make it possible to go beyond observables and imagine a world not yet seen. Models enable predictions of the form “if … then … therefore” to be made in order to test hypothetical explanations.	 	
+
+Engineering makes use of models and simulations to analyze existing systems so as to see where flaws might occur or to test possible solutions to a new problem. Engineers also call on models of various sorts to test proposed systems and to recognize the strengths and limitations of their designs.
 
 
 3. Planning and Carrying Out Investigations
 
-Scientific investigation may be conducted in the field or the laboratory. A major practice of scientists is planning and carrying out a systematic investigation, which requires the identification of what is to be recorded and, if applicable, what are to be treated as the dependent and independent variables (control of variables). Observations and data collected from such work are used to test existing theories and explanations or to revise and develop new ones.	 	Engineers use investigation both to gain data essential for specifying design criteria or parameters and to test their designs. Like scientists, engineers must identify relevant variables, decide how they will be measured, and collect data for analysis. Their investigations help them to identify how effective, efficient, and durable their designs may be under a range of conditions.
-Page 51
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Scientific investigation may be conducted in the field or the laboratory. A major practice of scientists is planning and carrying out a systematic investigation, which requires the identification of what is to be recorded and, if applicable, what are to be treated as the dependent and independent variables (control of variables). Observations and data collected from such work are used to test existing theories and explanations or to revise and develop new ones.	 	
+
+Engineers use investigation both to gain data essential for specifying design criteria or parameters and to test their designs. Like scientists, engineers must identify relevant variables, decide how they will be measured, and collect data for analysis. Their investigations help them to identify how effective, efficient, and durable their designs may be under a range of conditions.
 
 
 4. Analyzing and Interpreting Data
 
-Scientific investigations produce data that must be analyzed in order to derive meaning. Because data usually do not speak for themselves, scientists use a range of tools—including tabulation, graphical interpretation, visualization, and statistical analysis—to identify the significant features and patterns in the data. Sources of error are identified and the degree of certainty calculated. Modern technology makes the collection of large data sets much easier, thus providing many secondary sources for analysis.	 	Engineers analyze data collected in the tests of their designs and investigations; this allows them to compare different solutions and determine how well each one meets specific design criteria—that is, which design best solves the problem within the given constraints. Like scientists, engineers require a range of tools to identify the major patterns and interpret the results.
+Scientific investigations produce data that must be analyzed in order to derive meaning. Because data usually do not speak for themselves, scientists use a range of tools—including tabulation, graphical interpretation, visualization, and statistical analysis—to identify the significant features and patterns in the data. Sources of error are identified and the degree of certainty calculated. Modern technology makes the collection of large data sets much easier, thus providing many secondary sources for analysis.	 	
+
+Engineers analyze data collected in the tests of their designs and investigations; this allows them to compare different solutions and determine how well each one meets specific design criteria—that is, which design best solves the problem within the given constraints. Like scientists, engineers require a range of tools to identify the major patterns and interpret the results.
 
 
 5. Using Mathematics and Computational Thinking
 
-In science, mathematics and computation are fundamental tools for representing physical variables and their relationships. They are used for a range of tasks, such as constructing simulations, statistically analyzing data, and recognizing, expressing, and applying quantitative relationships. Mathematical and computational approaches enable predictions of the behavior of physical systems, along with the testing of such predictions. Moreover, statistical techniques are invaluable for assessing the significance of patterns or correlations.	 	In engineering, mathematical and computational representations of established relationships and principles are an integral part of design. For example, structural engineers create mathematically based analyses of designs to calculate whether they can stand up to the expected stresses of use and if they can be completed within acceptable budgets. Moreover, simulations of designs provide an effective test bed for the development of designs and their improvement.
-Page 52
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+In science, mathematics and computation are fundamental tools for representing physical variables and their relationships. They are used for a range of tasks, such as constructing simulations, statistically analyzing data, and recognizing, expressing, and applying quantitative relationships. Mathematical and computational approaches enable predictions of the behavior of physical systems, along with the testing of such predictions. Moreover, statistical techniques are invaluable for assessing the significance of patterns or correlations.	 	
+
+In engineering, mathematical and computational representations of established relationships and principles are an integral part of design. For example, structural engineers create mathematically based analyses of designs to calculate whether they can stand up to the expected stresses of use and if they can be completed within acceptable budgets. Moreover, simulations of designs provide an effective test bed for the development of designs and their improvement.
 
 
 6. Constructing Explanations and Designing Solutions
 
-The goal of science is the construction of theories that can provide explanatory accounts of features of the world. A theory becomes accepted when it has been shown to be superior to other explanations in the breadth of phenomena it accounts for and in its explanatory coherence and parsimony. Scientific explanations are explicit applications of theory to a specific situation or phenomenon, perhaps with the intermediary of a theory-based model for the system under study. The goal for students is to construct logically coherent explanations of phenomena that incorporate their current understanding of science, or a model that represents it, and are consistent with the available evidence.	 	Engineering design, a systematic process for solving engineering problems, is based on scientific knowledge and models of the material world. Each proposed solution results from a process of balancing competing criteria of desired functions, technological feasibility, cost, safety, esthetics, and compliance with legal requirements. There is usually no single best solution but rather a range of solutions. Which one is the optimal choice depends on the criteria used for making evaluations.
+The goal of science is the construction of theories that can provide explanatory accounts of features of the world. A theory becomes accepted when it has been shown to be superior to other explanations in the breadth of phenomena it accounts for and in its explanatory coherence and parsimony. Scientific explanations are explicit applications of theory to a specific situation or phenomenon, perhaps with the intermediary of a theory-based model for the system under study. The goal for students is to construct logically coherent explanations of phenomena that incorporate their current understanding of science, or a model that represents it, and are consistent with the available evidence.	 	
+
+Engineering design, a systematic process for solving engineering problems, is based on scientific knowledge and models of the material world. Each proposed solution results from a process of balancing competing criteria of desired functions, technological feasibility, cost, safety, esthetics, and compliance with legal requirements. There is usually no single best solution but rather a range of solutions. Which one is the optimal choice depends on the criteria used for making evaluations.
 
 
 7. Engaging in Argument from Evidence
 
-In science, reasoning and argument are essential for identifying the strengths and weaknesses of a line of reasoning and for finding the best explanation for a natural phenomenon. Scientists must defend their explanations, formulate evidence based on a solid foundation of data, examine their own understanding in light of the evidence and comments offered by others, and collaborate with peers in searching for the best explanation for the phenomenon being investigated.	 	In engineering, reasoning and argument are essential for finding the best possible solution to a problem. Engineers collaborate with their peers throughout the design process, with a critical stage being the selection of the most promising solution among a field of competing ideas. Engineers use systematic methods to compare alternatives, formulate evidence based on test data, make arguments from evidence to defend their conclusions, evaluate critically the ideas of others, and revise their designs in order to achieve the best solution to the problem at hand.
-Page 53
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+In science, reasoning and argument are essential for identifying the strengths and weaknesses of a line of reasoning and for finding the best explanation for a natural phenomenon. Scientists must defend their explanations, formulate evidence based on a solid foundation of data, examine their own understanding in light of the evidence and comments offered by others, and collaborate with peers in searching for the best explanation for the phenomenon being investigated.	 	
 
+In engineering, reasoning and argument are essential for finding the best possible solution to a problem. Engineers collaborate with their peers throughout the design process, with a critical stage being the selection of the most promising solution among a field of competing ideas. Engineers use systematic methods to compare alternatives, formulate evidence based on test data, make arguments from evidence to defend their conclusions, evaluate critically the ideas of others, and revise their designs in order to achieve the best solution to the problem at hand.
 
 8. Obtaining, Evaluating, and Communicating Information
 
-Science cannot advance if scientists are unable to communicate their findings clearly and persuasively or to learn about the findings of others. A major practice of science is thus the communication of ideas and the results of inquiry—orally, in writing, with the use of tables, diagrams, graphs, and equations, and by engaging in extended discussions with scientific peers. Science requires the ability to derive meaning from scientific texts (such as papers, the Internet, symposia, and lectures), to evaluate the scientific validity of the information thus acquired, and to integrate that information.	 	Engineers cannot produce new or improved technologies if the advantages of their designs are not communicated clearly and persuasively. Engineers need to be able to express their ideas, orally and in writing, with the use of tables, graphs, drawings, or models and by engaging in extended discussions with peers. Moreover, as with scientists, they need to be able to derive meaning from colleagues’ texts, evaluate the information, and apply it usefully. In engineering and science alike, new technologies are now routinely available that extend the possibilities for collaboration and communication.
+Science cannot advance if scientists are unable to communicate their findings clearly and persuasively or to learn about the findings of others. A major practice of science is thus the communication of ideas and the results of inquiry—orally, in writing, with the use of tables, diagrams, graphs, and equations, and by engaging in extended discussions with scientific peers. Science requires the ability to derive meaning from scientific texts (such as papers, the Internet, symposia, and lectures), to evaluate the scientific validity of the information thus acquired, and to integrate that information.	 	
+
+Engineers cannot produce new or improved technologies if the advantages of their designs are not communicated clearly and persuasively. Engineers need to be able to express their ideas, orally and in writing, with the use of tables, graphs, drawings, or models and by engaging in extended discussions with peers. Moreover, as with scientists, they need to be able to derive meaning from colleagues’ texts, evaluate the information, and apply it usefully. In engineering and science alike, new technologies are now routinely available that extend the possibilities for collaboration and communication.
 
 
-Page 54
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Practice 1
 
 Asking Questions and Defining Problems
@@ -625,23 +626,19 @@ Questions are the engine that drive science and engineering.
 
 Science asks
 
-      •   What exists and what happens?
-
-      •   Why does it happen?
-
-      •   How does one know?
+- What exists and what happens?
+- Why does it happen?
+- How does one know?
 
 Engineering asks
 
-      •   What can be done to address a particular human need or want?
-
-      •   How can the need be better specified?
-
-      •   What tools and technologies are available, or could be developed, for addressing this need?
+- What can be done to address a particular human need or want?
+- How can the need be better specified?
+- What tools and technologies are available, or could be developed, for addressing this need?
 
 Both science and engineering ask
 
-      •   How does one communicate about phenomena, evidence, explanations, and design solutions?
+- How does one communicate about phenomena, evidence, explanations, and design solutions?
 
 Asking questions is essential to developing scientific habits of mind. Even for individuals who do not become scientists or engineers, the ability to ask well-defined questions is an important component of science literacy, helping to make them critical consumers of scientific knowledge.
 
@@ -655,7 +652,7 @@ What are the possible trade-offs? And more questions arise when testing solution
 
 The experience of learning science and engineering should therefore develop students’ ability to ask—and indeed, encourage them to ask—well-formulated questions that can be investigated empirically. Students also need to recognize the distinction between questions that can be answered empirically and those that are answerable only in other domains of knowledge or human experience.
 
-GOALS
+** GOALS
 
 By grade 12, students should be able to
 
@@ -672,7 +669,7 @@ By grade 12, students should be able to
 - For engineering, ask questions about the need or desire to be met in order to define constraints and specifications for a solution.
 
 
-PROGRESSION
+** PROGRESSION
 
 Students at any grade level should be able to ask questions of each other about the texts they read, the features of the phenomena they observe, and the conclusions they draw from their models or scientific investigations. For engineering, they should ask questions to define the problem to be solved and to elicit ideas that lead to the constraints and specifications for its solution. As they progress across the grades, their questions should become more relevant, focused, and sophisticated. Facilitating such evolution will require a classroom culture that respects and values good questions, that offers students opportunities to refine their questions and questioning strategies, and that incorporates the teaching of effective questioning strategies across all grade levels. As a result, students will become increasingly proficient at posing questions that request relevant empirical evidence; that seek to refine a model, an explanation, or an engineering problem; or that challenge the premise of an argument or the suitability of a design.
 
