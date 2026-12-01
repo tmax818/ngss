@@ -1,4 +1,4 @@
-#+title: raw text
+#+title: text.org
 
 * SUMMARY
 
@@ -13,9 +13,7 @@ The framework is based on a rich and growing body of research on teaching and le
 The committee recommends that science education in grades K-12 be built around three major dimensions (see Box S-1 for details of each dimension). These dimensions are
 
 - Scientific and engineering practices
-
 - Crosscutting concepts that unify the study of science and engineering through their common application across fields
-
 - Core ideas in four disciplinary areas: physical sciences; life sciences; earth and space sciences; and engineering, technology, and applications of science
 
 To support students’ meaningful learning in science and engineering, all three dimensions need to be integrated into standards, curriculum, instruction, and assessment. Engineering and technology are featured alongside the natural sciences (physical sciences, life sciences, and earth and space sciences) for two critical reasons: (1) to reflect the importance of understanding the human-built world and (2) to recognize the value of better integrating the teaching and learning of science, engineering, and technology.
@@ -31,35 +29,22 @@ THE THREE DIMENSIONS OF THE FRAMEWORK
 1 Scientific and Engineering Practices
 
 1. Asking questions (for science) and defining problems (for engineering)
-
 2. Developing and using models
-
 3. Planning and carrying out investigations
-
 4. Analyzing and interpreting data
-
 5. Using mathematics and computational thinking
-
 6. Constructing explanations (for science) and designing solutions (for engineering)
-
 7. Engaging in argument from evidence
-
 8. Obtaining, evaluating, and communicating information
 
 2 Crosscutting Concepts
 
 1. Patterns
-
 2. Cause and effect: Mechanism and explanation
-
 3. Scale, proportion, and quantity
-
 4. Systems and system models
-
 5. Energy and matter: Flows, cycles, and conservation
-
 6. Structure and function
-
 7. Stability and change
 
 3 Disciplinary Core Ideas
@@ -67,43 +52,33 @@ THE THREE DIMENSIONS OF THE FRAMEWORK
 Physical Sciences
 
 PS1: Matter and its interactions
-
 PS2: Motion and stability: Forces and interactions
-
 PS3: Energy
-
 PS4: Waves and their applications in technologies for information transfer
 
 Life Sciences
 
 LS1: From molecules to organisms: Structures and processes
-
 LS2: Ecosystems: Interactions, energy, and dynamics
-
 LS3: Heredity: Inheritance and variation of traits
-
 LS4: Biological evolution: Unity and diversity
 
 Earth and Space Sciences
 
 ESS1: Earth’s place in the universe
-
 ESS2: Earth’s systems
-
 ESS3: Earth and human activity
 
 Engineering, Technology, and Applications of Science
 
 ETS1: Engineering design
-
 ETS2: Links among engineering, technology, science, and society
 
-Page 4
-Suggested Citation: "Summary." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+
 administrators, professionals responsible for science teacher education, and science educators working in informal settings.
 
 The report also identifies the challenges inherent in aligning the components of K-12 science education with this new vision for science and engineering education, provides recommendations for standards development, and lays out a research agenda that would generate the insights needed to update the framework and inform new standards in the future. The committee emphasizes that greater improvements in K-12 science and engineering education will be made when all components of the system—from standards and assessments, to support for new and established teachers, to providing sufficient time for learning science—are aligned with the framework’s vision.
-National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://doi.org/10.17226/13165.
+
 
 * 1 A NEW CONCEPTUAL FRAMEWORK
 
@@ -119,14 +94,7 @@ There are two primary reasons why a new framework is needed at this time. One is
 
 ** A VISION FOR K-12 EDUCATION IN THE SCIENCES AND ENGINEERING
 
-The framework is designed to help realize a vision for education in the sciences and engineering in which students, over multiple years of school, actively engage in scientific and engineering practices and apply crosscutting concepts to deepen
-
-Page 9
-Suggested Citation: "1 A New Conceptual Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-their understanding of the core ideas in these fields. The learning experiences provided for students should engage them with fundamental questions about the world and with how scientists have investigated and found answers to those questions. Throughout grades K-12, students should have the opportunity to carry out scientific investigations and engineering design projects related to the disciplinary core ideas.
-
-
+The framework is designed to help realize a vision for education in the sciences and engineering in which students, over multiple years of school, actively engage in scientific and engineering practices and apply crosscutting concepts to deepen their understanding of the core ideas in these fields. The learning experiences provided for students should engage them with fundamental questions about the world and with how scientists have investigated and found answers to those questions. Throughout grades K-12, students should have the opportunity to carry out scientific investigations and engineering design projects related to the disciplinary core ideas.
 
 By the end of the 12th grade, students should have gained sufficient knowledge of the practices, crosscutting concepts, and core ideas of science and engineering to engage in public discussions on science-related issues, to be critical consumers of scientific information related to their everyday lives, and to continue to learn about science throughout their lives. They should come to appreciate that science and the current scientific understanding of the world are the result of many hundreds of years of creative human endeavor. It is especially important to note that the above goals are for all students, not just those who pursue careers in science, engineering, or technology or those who continue on to higher education.
 
@@ -160,12 +128,7 @@ Third, the framework emphasizes that learning about science and engineering invo
 
 The terms “science,” “engineering,” and “technology” are often lumped together as a single phrase, both in this report and in education policy circles. But it is important to define what is meant by each of these terms in this report—and why.
 
-In the K-12 context, science is generally taken to mean the traditional natural sciences: physics, chemistry, biology, and (more recently) earth, space, and environmental sciences. In this document, we include core ideas for these disciplinary areas, but not for all areas of science, as discussed further below. This limitation matches our charge and the need of schools for a next generation of standards in these areas. Engineering and technology are included as they relate to the applications of science, and in so doing they offer students a path to strengthen their understanding of the role of sciences. We use the term engineering in a very broad sense to mean any engagement in a systematic practice of design to achieve solutions to particular human problems. Likewise, we broadly use the term technology to include all types of human-made systems and processes—not in the
-
-Page 12
-Suggested Citation: "1 A New Conceptual Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-limited sense often used in schools that equates technology with modern computational and communications devices. Technologies result when engineers apply their understanding of the natural world and of human behavior to design ways to satisfy human needs and wants. This is not to say that science necessarily precedes technology; throughout history, advances in scientific understanding often have been driven by engineers’ questions as they work to design new or improved machines or systems.
+In the K-12 context, science is generally taken to mean the traditional natural sciences: physics, chemistry, biology, and (more recently) earth, space, and environmental sciences. In this document, we include core ideas for these disciplinary areas, but not for all areas of science, as discussed further below. This limitation matches our charge and the need of schools for a next generation of standards in these areas. Engineering and technology are included as they relate to the applications of science, and in so doing they offer students a path to strengthen their understanding of the role of sciences. We use the term engineering in a very broad sense to mean any engagement in a systematic practice of design to achieve solutions to particular human problems. Likewise, we broadly use the term technology to include all types of human-made systems and processes—not in the limited sense often used in schools that equates technology with modern computational and communications devices. Technologies result when engineers apply their understanding of the natural world and of human behavior to design ways to satisfy human needs and wants. This is not to say that science necessarily precedes technology; throughout history, advances in scientific understanding often have been driven by engineers’ questions as they work to design new or improved machines or systems.
 
 Engineering and technology, defined in these broad ways, are included in the framework for several reasons. First, the committee thinks it is important for students to explore the practical use of science, given that a singular focus on the core ideas of the disciplines would tend to shortchange the importance of applications. Second, at least at the K-8 level, these topics typically do not appear elsewhere in the curriculum and thus are neglected if not included in science instruction. Finally, engineering and technology provide a context in which students can test their own developing scientific knowledge and apply it to practical problems; doing so enhances their understanding of science—and, for many, their interest in science—as they recognize the interplay among science, engineering, and technology. We are convinced that engagement in the practices of engineering design is as much a part of learning science as engagement in the practices of science [2].
 
@@ -186,16 +149,11 @@ First, the original charge to the committee did not include these disciplines. S
 
 Third, the committee based the framework on existing documents that outline the major ideas for K-12 science education, including the National Science Education Standards (NSES) [3], the Benchmarks for Science Literacy [4] and the accompanying Atlas [5], the Science Framework for the 2009 National Assessment of Educational Progress (NAEP) [6], and the Science College Board Standards for College Success [7]. Most of these documents do not cover all of the fields that are part of the social, behavioral, and economic sciences comprehensively, and some omit them entirely.
 
-Fourth, understanding how to integrate the social, behavioral, and economic sciences into standards, given how subjects are currently organized in the K-12 system, is especially complex. These fields have typically not been included as part of the science curriculum and, as noted above, are not represented systematically in some of the major national-level documents that identify core concepts for K-12 science. Also, many of the topics related to the social, behavioral, and economic sciences are incorporated into curricula or courses identified as social studies and may be taught from a humanities perspective. In fact, the National Council for the Social Studies has a set of National Curriculum Standards for Social Studies that
-
-Page 14
-Suggested Citation: "1 A New Conceptual Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-includes standards in such areas as psychology, sociology, geography, anthropology, political science, and economics[8].
+Fourth, understanding how to integrate the social, behavioral, and economic sciences into standards, given how subjects are currently organized in the K-12 system, is especially complex. These fields have typically not been included as part of the science curriculum and, as noted above, are not represented systematically in some of the major national-level documents that identify core concepts for K-12 science. Also, many of the topics related to the social, behavioral, and economic sciences are incorporated into curricula or courses identified as social studies and may be taught from a humanities perspective. In fact, the National Council for the Social Studies has a set of National Curriculum Standards for Social Studies that includes standards in such areas as psychology, sociology, geography, anthropology, political science, and economics[8].
 
 The limited treatment of these fields in this report’s framework should not, however, be interpreted to mean that the social, behavioral, and economic sciences should be omitted from the K-12 curriculum. On the contrary, the committee strongly believes that these important disciplines need their own framework for defining core concepts to be learned at the K-12 level and that learning (the development of understanding of content and practices) in the physical, life, earth, and space sciences and engineering should be strongly linked with parallel learning in the social, behavioral, and economic sciences. Any such framework must also address important and challenging issues of school and curriculum organization around the domain of social sciences and social studies.
 
-Our committee has neither the charge nor the expertise to undertake that important work. Thus, although we have included references to some of the social, behavioral, and economic issues connected to the sciences that are the focus of our own framework (see, for example, Core Idea 2 in engineering, technology, and applications of science), we do not consider these references to define the entirety of what students should learn or discuss about social, behavioral, and economic sciences.
+Our committee has neither the charge nor the expertise to undertake that important work. Thus, although we have included ** references to some of the social, behavioral, and economic issues connected to the sciences that are the focus of our own framework (see, for example, Core Idea 2 in engineering, technology, and applications of science), we do not consider these ** references to define the entirety of what students should learn or discuss about social, behavioral, and economic sciences.
 
 In a separate effort, the National Research Council (NRC) has plans to convene a workshop to begin exploring a definition of what core ideas in the social, behavioral, and economic sciences would be appropriate to teach at the K-12 level and at what grade levels to introduce them. As noted above, there are many quite distinct realms of study covered by the terms. Given the multiplicity and variety of disciplines involved, only a few of which are currently addressed in any way in K-12 classrooms, there is much work to be done to address the role of these sciences in the development of an informed 21st-century citizen. It is clear, however, to the authors of this report that these sciences, although different in focus, do have much in common with the subject areas included here, so that much of what this report discusses in defining scientific and engineering practices and crosscutting concepts has application across this broader realm of science.
 
@@ -209,7 +167,7 @@ The Committee on a Conceptual Framework for New K-12 Science Education Standards
 
 The committee’s charge was to develop a conceptual framework that would specify core ideas in the life sciences, physical sciences, earth and space sciences, and engineering and technology, as well as crosscutting concepts and practices, around which standards should be developed. The committee was also charged with articulating how these disciplinary ideas and crosscutting concepts intersect for at least three grade levels and to develop guidance for implementation (see Box 1-1).
 
-Scope and Approach
+*** Scope and Approach
 
 The committee carried out the charge through an iterative process of amassing information, deliberating on it, identifying gaps, gathering further information to fill these gaps, and holding further discussions. In our search for particulars, we held three public fact-finding meetings, reviewed published reports and unpublished research, and commissioned experts to prepare and present papers. At our fourth meeting, we deliberated on the form and structure of the framework and on the content of the report’s supporting chapters, to prepare a draft framework for public release in July 2010. During the fifth and sixth meetings, we considered the feedback received from the public and developed a plan for revising the draft framework based on this input (see below for further details).
 
@@ -288,7 +246,8 @@ lead to improvements in K-12 science education unless the other components of th
 
 Page 21
 Suggested Citation: "1 A New Conceptual Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+
+** REFERENCES
 
 1. Schmidt, W.H., McKnight, C.C., and Raizen, S. (1997). A Splintered Vision: An Investigation of U.S. Science and Mathematics Education. U.S. National Research Center for the Third International Mathematics and Science Study. Boston, MA: Kluwer Academic.
 
@@ -309,7 +268,6 @@ REFERENCES
 9. National Research Council. (2006). Systems for State Science Assessment. M.R. Wilson and M.W. Bertenthal (Eds.). Committee on Test Design for K-12 Science Achievement. Board on Testing and Assessment, Center for Education. Division of Behavioral and Social Sciences and Education. Washington, DC: The National Academies Press.
 National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://doi.org/10.17226/13165.
 
-
 * 2 GUIDING ASSUMPTIONS AND ORGANIZATION OF THE FRAMEWORK
 
 The conceptual framework presented in this report is based on a large and growing body of research on teaching and learning science. Much of this research base has been synthesized in other National Research Council (NRC) reports. Research on how children learn science and the implications for science instruction in grades K-8 was central to Taking Science to School [1], America’s Lab Report [2] examined the role of laboratory experiences in high school science instruction, and Learning Science in Informal Environments [3] focused on the role of science learning experiences outside school. Complementing these publications, Systems for State Science Assessment [4] studied large-scale assessments of science learning, and Engineering in K-12 Education [5] looked into the knowledge and skills needed to introduce students to engineering in grades K-12. All of these NRC reports have been essential input to the development of the framework.
@@ -321,11 +279,11 @@ The framework also builds on two other prior works on standards: Benchmarks for 
 
 Several guiding principles, drawn from what is known about the nature of learning science, underlie both the structure and the content of the framework. These principles include young children’s capacity to learn science, a focus on core ideas, the development of true understanding over time, the consideration both of knowledge and practice, the linkage of science education to students’ interests and experiences, and the promotion of equity.
 
-Children Are Born Investigators
+*** Children Are Born Investigators
 
 The research summarized in Taking Science to School [1] revealed that children entering kindergarten have surprisingly sophisticated ways of thinking about the world, based in part on their direct experiences with the physical environment, such as watching objects fall or collide and observing plants and animals [11-16]. They also learn about the world through everyday activities, such as talking with their families, pursuing hobbies, watching television, and playing with friends [3]. As children try to understand and influence the world around them, they develop ideas about their role in that world and how it works [17-19]. In fact, the capacity of young children—from all backgrounds and socioeconomic levels—to reason in sophisticated ways is much greater than has long been assumed [1]. Although they may lack deep knowledge and extensive experience, they often engage in a wide range of subtle and complex reasoning about the world [20-23]. Thus, before they even enter school, children have developed their own ideas about the physical, biological, and social worlds and how they work. By listening to and taking these ideas seriously, educators can build on what children already know and can do. Such initial ideas may be more or less cohesive and sometimes may be incorrect. However, some of children’s early intuitions about the world can be used as a foundation to build remarkable understanding, even in the earliest grades. Indeed, both building on and refining prior conceptions (which can include misconceptions) are important in teaching science at any grade level. The implication of these findings for the framework is that building progressively more sophisticated explanations of natural phenomena is central throughout grades K-5, as opposed to focusing only on description in the early grades and leaving explanation to the later grades. Similarly, students can engage in scientific and engineering practices beginning in the early grades.
 
-Focusing on Core Ideas and Practices
+*** Focusing on Core Ideas and Practices
 
 The framework focuses on a limited set of core ideas in order to avoid the coverage of multiple disconnected topics—the oft-mentioned mile wide and inch deep. This focus allows for deep exploration of important concepts, as well as time for students to develop meaningful understanding, to actually practice science and engineering, and to reflect on their nature. It also results in a science education that extends in a more coherent way across grades K-12.
 
@@ -335,11 +293,11 @@ Importantly, this approach will also help students build the capacity to develop
 
 Building progressively more sophisticated explanations of natural phenomena is central throughout grades K-5, as opposed to focusing only on description in the early grades and leaving explanation to the later grades.
 
-Understanding Develops Over Time
+*** Understanding Develops Over Time
 
 To develop a thorough understanding of scientific explanations of the world, students need sustained opportunities to work with and develop the underlying ideas and to appreciate those ideas’ interconnections over a period of years rather than weeks or months [1]. This sense of development has been conceptualized in the idea of learning progressions [1, 25, 26]. If mastery of a core idea in a science discipline is the ultimate educational destination, then well-designed learning progressions provide a map of the routes that can be taken to reach that destination. Such progressions describe both how students’ understanding of the idea matures over time and the instructional supports and experiences that are needed for them to make progress. Learning progressions may extend all the way from preschool to 12th grade and beyond—indeed, people can continue learning about scientific core ideas their entire lives. Because learning progressions extend over multiple years, they can prompt educators to consider how topics are presented at each grade level so that they build on prior understanding and can support increasingly sophisticated learning. Hence, core ideas and their related learning progressions are key organizing principles for the design of the framework.
 
-Science and Engineering Require Both Knowledge and Practice
+*** Science and Engineering Require Both Knowledge and Practice
 
 Science is not just a body of knowledge that reflects current understanding of the world; it is also a set of practices used to establish, extend, and refine that knowledge. Both elements—knowledge and practice—are essential.
 
@@ -349,109 +307,76 @@ Finally, science is fundamentally a social enterprise, and scientific knowledge 
 
 Similarly, engineering involves both knowledge and a set of practices. The major goal of engineering is to solve problems that arise from a specific human need or desire. To do this, engineers rely on their knowledge of science and mathematics as well as their understanding of the engineering design process. Defining and solving the problem, that is, specifying what is needed and designing a solution for it, are the parts of engineering on which we focus in this framework, both because they provide students a place to practice the application of their understanding of science and because the design process is an important way for K-12 students to develop an understanding of engineering as a discipline and as a possible career path. The work of engineers, like the work of scientists, involves both individual and cooperative effort; and it requires specialized knowledge. Hence, we include both engineering practices and engineering core ideas in this framework.
 
-Connecting to Students’ Interests and Experiences
+*** Connecting to Students’ Interests and Experiences
 
 A rich science education has the potential to capture students’ sense of wonder about the world and to spark their desire to continue learning about science throughout their lives. Research suggests that personal interest, experience, and enthusiasm—critical to children’s learning of science at school or in other settings—may also be linked to later educational and career choices [27-30]. Thus, in order for students to develop a sustained attraction to science and for them to appreciate the many ways in which it is pertinent to their daily lives, classroom learning experiences in science need to connect with their own interests and experiences.
 
 As a strategy for building on prior interest, the disciplinary core ideas identified here are described not only with an eye toward the knowledge that students bring with them to school but also toward the kinds of questions they are likely to pose themselves at different ages. Such questions as “Where do we come from?,” “Why is the sky blue?,” and “What is the smallest piece of matter?” are fundamental hooks that engage young people. Framing a curriculum around such sets of questions helps to communicate relevance and salience to this audience.
 
-Promoting Equity
+*** Promoting Equity
 
 Equity in science education requires that all students are provided with equitable opportunities to learn science and become engaged in science and engineering practices; with access to quality space, equipment, and teachers to support and motivate that learning and engagement; and adequate time spent on science. In addition, the issue of connecting to students’ interests and experiences is particularly important for broadening participation in science. There is increasing recognition that the diverse customs and orientations that members of different cultural communities bring both to formal and to informal science learning contexts are assets on which to build—both for the benefit of the student and ultimately of science itself. For example, researchers have documented that children reared in rural agricultural communities, who experience intense and regular interactions with plants and animals, develop more sophisticated understanding of ecology and biological species than do urban and suburban children of the same age [31-33].
-
-Page 29
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
 
 Others have identified connections between children’s culturally based storytelling and their engagement in argumentation and science inquiry, and some of these researchers have also documented pedagogical means of using such connections to support students’ science learning and promote educational equity [34]. The research demonstrates the importance of embracing diversity as a means of enhancing learning about science and the world, especially as society in the United States becomes progressively more diverse with respect to language, ethnicity, and race.
 
 The goal of educational equity is one of the reasons to have rigorous standards that apply to all students. Not only should all students be expected to attain these standards, but also work is needed to ensure that all are provided with high-quality opportunities to engage in significant science and engineering learning.
 
-STRUCTURE OF THE FRAMEWORK
+** STRUCTURE OF THE FRAMEWORK
 
 Based on the guiding principles outlined above, we have created a framework—comprised of three dimensions—that broadly outlines the knowledge and practices of the sciences and engineering that all students should learn by the end of high school:
 
 - Dimension 1 describes scientific and engineering practices.
-
 - Dimension 2 describes crosscutting concepts—that is, those having applicability across science disciplines.
-
 - Dimension 3 describes core ideas in the science disciplines and of the relationships among science, engineering, and technology.
 
-The three dimensions of the framework, which constitute the major conclusions of this report, are presented in separate chapters. However, in order to facilitate students’ learning, the dimensions must be woven together in standards,
+The three dimensions of the framework, which constitute the major conclusions of this report, are presented in separate chapters. However, in order to facilitate students’ learning, the dimensions must be woven together in standards, curricula, instruction, and assessments. When they explore particular disciplinary ideas from Dimension 3, students will do so by engaging in practices articulated in Dimension 1 and should be helped to make connections to the crosscutting concepts in Dimension 2.
 
-Page 30
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-curricula, instruction, and assessments. When they explore particular disciplinary ideas from Dimension 3, students will do so by engaging in practices articulated in Dimension 1 and should be helped to make connections to the crosscutting concepts in Dimension 2.
-
-Dimension 1: Practices
+*** Dimension 1: Practices
 
 Dimension 1 describes (a) the major practices that scientists employ as they investigate and build models and theories about the world and (b) a key set of engineering practices that engineers use as they design and build systems. We use the term “practices” instead of a term such as “skills” to emphasize that engaging in scientific investigation requires not only skill but also knowledge that is specific to each practice.
 
 Similarly, because the term “inquiry,” extensively referred to in previous standards documents, has been interpreted over time in many different ways throughout the science education community, part of our intent in articulating the practices in Dimension 1 is to better specify what is meant by inquiry in science and the range of cognitive, social, and physical practices that it requires. As in all inquiry-based approaches to science teaching, our expectation is that students will themselves engage in the practices and not merely learn about them secondhand. Students cannot comprehend scientific practices, nor fully appreciate the nature of scientific knowledge itself, without directly experiencing those practices for themselves.
 
-Dimension 2: Crosscutting Concepts
+*** Dimension 2: Crosscutting Concepts
 
 The crosscutting concepts have application across all domains of science. As such, they provide one way of linking across the domains in Dimension 3. These crosscutting concepts are not unique to this report. They echo many of the unifying concepts and processes in the National Science Education Standards [7], the common themes in the Benchmarks for Science Literacy [6], and the unifying concepts in the Science College Board Standards for College Success [9]. The framework’s structure also reflects discussions related to the NSTA Science Anchors project, which emphasized the need to consider not only disciplinary content but also the ideas and practices that cut across the science disciplines.
 
-Dimension 3: Disciplinary Core Ideas
+*** Dimension 3: Disciplinary Core Ideas
 
-The continuing expansion of scientific knowledge makes it impossible to teach all the ideas related to a given discipline in exhaustive detail during the K-12 years.
-
-Page 31
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-But given the cornucopia of information available today virtually at a touch—people live, after all, in an information age—an important role of science education is not to teach “all the facts” but rather to prepare students with sufficient core knowledge so that they can later acquire additional information on their own. An education focused on a limited set of ideas and practices in science and engineering should enable students to evaluate and select reliable sources of scientific information and allow them to continue their development well beyond their K-12 school years as science learners, users of scientific knowledge, and perhaps also as producers of such knowledge.
+The continuing expansion of scientific knowledge makes it impossible to teach all the ideas related to a given discipline in exhaustive detail during the K-12 years. But given the cornucopia of information available today virtually at a touch—people live, after all, in an information age—an important role of science education is not to teach “all the facts” but rather to prepare students with sufficient core knowledge so that they can later acquire additional information on their own. An education focused on a limited set of ideas and practices in science and engineering should enable students to evaluate and select reliable sources of scientific information and allow them to continue their development well beyond their K-12 school years as science learners, users of scientific knowledge, and perhaps also as producers of such knowledge.
 
 With these ends in mind, the committee developed its small set of core ideas in science and engineering by applying the criteria listed below. Although not every core idea will satisfy every one of the criteria, to be regarded as core, each idea must meet at least two of them (though preferably three or all four).
 
 Specifically, a core idea for K-12 science instruction should
 
 1. Have broad importance across multiple sciences or engineering disciplines or be a key organizing principle of a single discipline.
-
 2. Provide a key tool for understanding or investigating more complex ideas and solving problems.
-
 3. Relate to the interests and life experiences of students or be connected to societal or personal concerns that require scientific or technological knowledge.
-
 4. Be teachable and learnable over multiple grades at increasing levels of depth and sophistication. That is, the idea can be made accessible to younger students but is broad enough to sustain continued investigation over years.
 
 In organizing Dimension 3, we grouped disciplinary ideas into four major domains: the physical sciences; the life sciences; the earth and space sciences; and engineering, technology, and applications of science. At the same time, true to Dimension 2, we acknowledge the multiple connections among domains. Indeed, more and more frequently, scientists work in interdisciplinary teams that blur traditional boundaries. As a consequence, in some instances core ideas, or elements of core ideas, appear in several disciplines (e.g., energy, human impact on the planet).
 
-Each core idea and its components are introduced with a question designed to show some aspect of the world that this idea helps to explain. The question
-
-Page 32
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Just as new science enables or sometimes demands new technologies, new technologies enable new scientific investigations, allowing scientists to probe realms and handle quantities of data previously inaccessible to them.
-
-is followed by a description of the understanding about the idea that should be developed by the end of high school. This structure is intended to stress that posing questions about the world and seeking to answer them is fundamental to doing science.
+Each core idea and its components are introduced with a question designed to show some aspect of the world that this idea helps to explain. The question is followed by a description of the understanding about the idea that should be developed by the end of high school. This structure is intended to stress that posing questions about the world and seeking to answer them is fundamental to doing science.
 
 The inclusion of core ideas related to engineering, technology, and applications of science reflects an increasing emphasis at the national level on considering connections among science, technology, engineering, and mathematics. It is also informed by a recent report from the NRC on engineering education in K-12, which highlights the linkages—which go both ways—between learning science and learning engineering. Just as new science enables or sometimes demands new technologies, new technologies enable new scientific investigations, allowing scientists to probe realms and handle quantities of data previously inaccessible to them.
 
-
-
 Moreover, the line between applied science and engineering is fuzzy. It is impossible to do engineering today without applying science in the process, and, in many areas of science, designing and building new experiments requires scientists to engage in some engineering practices. This interplay of science and engineering makes it appropriate to place engineering and technology as part of the science framework at the K-12 level. In this way, students can better see how science and engineering pertain to real-world problems and explore opportunities to apply their scientific knowledge to engineering design problems once this linkage is made.
 
-Finally, our effort to identify a small number of core ideas may disappoint some scientists and educators who find little or nothing of their favorite science topics included in the framework. But the committee is convinced that by building
+Finally, our effort to identify a small number of core ideas may disappoint some scientists and educators who find little or nothing of their favorite science topics included in the framework. But the committee is convinced that by building a strong base of core knowledge and competencies, understood in sufficient depth to be used, students will leave school better grounded in scientific knowledge and practices—and with greater interest in further learning in science—than when instruction “covers” multiple disconnected pieces of information that are memorized and soon forgotten once the test is over.
 
-Page 33
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-a strong base of core knowledge and competencies, understood in sufficient depth to be used, students will leave school better grounded in scientific knowledge and practices—and with greater interest in further learning in science—than when instruction “covers” multiple disconnected pieces of information that are memorized and soon forgotten once the test is over.
-
-Progressions Across K-12
+**** Progressions Across K-12
 
 The framework emphasizes developing students’ proficiency in science in a coherent way across grades K-12 following the logic of learning progressions. Developing detailed learning progressions for all of the practices, concepts, and ideas that make up the three dimensions was beyond the committee’s charge; however, we do provide some guidance on how students’ facility with the practices, concepts, and ideas may develop over multiple grades. For the practices and crosscutting concepts, the committee developed sketches of the possible progression for each practice or concept. These progressions do not specify grade bands because there was not enough available evidence to do so.
 
 For the disciplinary core ideas, we provide a set of grade band endpoints for each component idea that describe the developing understanding that students should have acquired by the ends of grades 2, 5, 8, and 12, respectively. These endpoints indicate how this idea should be developed across the span of the K-12 years. In standards, curriculum, and instruction, a more complete sequence that integrates the core ideas with the practices and crosscutting concepts will be needed.
 
-When possible, the grade band endpoints were informed by research on teaching and learning, particularly on learning progressions (see Appendix B for a list of the references the committee consulted). The committee referred to this literature to help determine students’ capabilities at a particular grade band given appropriate instructional support as well as potential difficulties. However, the availability of such research is uneven across the core and component ideas of Dimension 3. For this reason, the endpoints were also informed by the committee’s judgment about grade appropriateness. All in all, the endpoints provide a set of initial hypotheses about the progression of learning that can inform standards and serve as a basis for additional research.
+When possible, the grade band endpoints were informed by research on teaching and learning, particularly on learning progressions (see Appendix B for a list of the ** references the committee consulted). The committee referred to this literature to help determine students’ capabilities at a particular grade band given appropriate instructional support as well as potential difficulties. However, the availability of such research is uneven across the core and component ideas of Dimension 3. For this reason, the endpoints were also informed by the committee’s judgment about grade appropriateness. All in all, the endpoints provide a set of initial hypotheses about the progression of learning that can inform standards and serve as a basis for additional research.
 
-The endpoints follow a common trend across the grades. In grades K-2, we choose ideas about phenomena that students can directly experience and investigate. In grades 3-5, we include invisible but chiefly still macroscopic entities, such as what is inside the body or Earth, with which children will have had little
-
-Page 34
-Suggested Citation: "2 Guiding Assumptions and Organization of the Framework." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-direct experience. When microscopic entities are introduced, no stress is placed on understanding their size—just that they are too small to see directly. However, pictures, physical models, and simulations can represent the entities and relate them to phenomena that the students can investigate and interpret. In grades 6-8, we move to atomic-level explanations of physical phenomena and cellular-level explanations of life processes and biological structures, but without detail on the inner workings of an atom or a cell. Finally, in grades 9-12 we shift to subatomic and subcellular explanations. A similar progression of scales and abstraction of models applies in addressing phenomena of large scales and deep time. We have also included some “boundary statements” that specify the level of detail students are expected to know, but standards will need to further delineate such boundaries.
+The endpoints follow a common trend across the grades. In grades K-2, we choose ideas about phenomena that students can directly experience and investigate. In grades 3-5, we include invisible but chiefly still macroscopic entities, such as what is inside the body or Earth, with which children will have had little direct experience. When microscopic entities are introduced, no stress is placed on understanding their size—just that they are too small to see directly. However, pictures, physical models, and simulations can represent the entities and relate them to phenomena that the students can investigate and interpret. In grades 6-8, we move to atomic-level explanations of physical phenomena and cellular-level explanations of life processes and biological structures, but without detail on the inner workings of an atom or a cell. Finally, in grades 9-12 we shift to subatomic and subcellular explanations. A similar progression of scales and abstraction of models applies in addressing phenomena of large scales and deep time. We have also included some “boundary statements” that specify the level of detail students are expected to know, but standards will need to further delineate such boundaries.
 
 The progression for practices across the grades follows a similar pattern, with grades K-2 stressing observations and explanations related to direct experiences, grades 3-5 introducing simple models that help explain observable phenomena, and a transition to more abstract and more detailed models and explanations across the grades 6-8 and 9-12. The idea behind these choices is not that young children cannot reason abstractly or imagine unseen things but that their capacity to do so in a scientific context needs to be developed with opportunities presented over time. There is ample opportunity to develop scientific thinking, argumentation, and reasoning in the context of familiar phenomena in grades K-2, and that is the experience that will best support science learning across the grades.
 
-REFERENCES
+** ** REFERENCES
 
 1. National Research Council. (2007). Taking Science to School: Learning and Teaching Science in Grades K-8. Committee on Science Learning, Kindergarten Through Eighth Grade. R.A. Duschl, H.A. Schweingruber, and A.W. Shouse (Eds.). Board on Science Education, Center for Education. Division of Behavioral and Social Sciences and Education. Washington, DC: The National Academies Press.
 
@@ -612,13 +537,7 @@ Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." Natio
 
 sessions (e.g., “brainstorming”) to come up with a range of solutions and design alternatives for further development. Yet another step is the testing of potential solutions through the building and testing of physical or mathematical models and prototypes, all of which provide valuable data that cannot be obtained in any other way. With data in hand, the engineer can analyze how well the various solutions meet the given specifications and constraints and then evaluate what is needed to improve the leading design or devise a better one.
 
-In contrast, scientific studies may or may not be driven by any immediate practical application. On one hand, certain kinds of scientific research, such as that which led to Pasteur’s fundamental contributions to the germ theory of disease, were undertaken for practical purposes and resulted in important new technologies, including vaccination for anthrax and rabies and the pasteurization of milk to prevent spoilage. On the other hand, many scientific studies, such as the search for the planets orbiting distant stars, are driven by curiosity and undertaken with the aim of answering a question about the world or understanding an
-
-Students’ opportunities to immerse themselves in these practices and to explore why they are central to science and engineering are critical to appreciating the skill of the expert and the nature of his or her enterprise.
-
-Page 48
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-observed pattern. For science, developing such an explanation constitutes success in and of itself, regardless of whether it has an immediate practical application; the goal of science is to develop a set of coherent and mutually consistent theoretical descriptions of the world that can provide explanations over a wide range of phenomena, For engineering, however, success is measured by the extent to which a human need or want has been addressed.
+In contrast, scientific studies may or may not be driven by any immediate practical application. On one hand, certain kinds of scientific research, such as that which led to Pasteur’s fundamental contributions to the germ theory of disease, were undertaken for practical purposes and resulted in important new technologies, including vaccination for anthrax and rabies and the pasteurization of milk to prevent spoilage. On the other hand, many scientific studies, such as the search for the planets orbiting distant stars, are driven by curiosity and undertaken with the aim of answering a question about the world or understanding an observed pattern. For science, developing such an explanation constitutes success in and of itself, regardless of whether it has an immediate practical application; the goal of science is to develop a set of coherent and mutually consistent theoretical descriptions of the world that can provide explanations over a wide range of phenomena, For engineering, however, success is measured by the extent to which a human need or want has been addressed.
 
 Both scientists and engineers engage in argumentation, but they do so with different goals. In engineering, the goal of argumentation is to evaluate prospective designs and then produce the most effective design for meeting the specifications and constraints. This optimization process typically involves trade-offs between competing goals, with the consequence that there is never just one “correct” solution to a design challenge. Instead, there are a number of possible solutions, and choosing among them inevitably involves personal as well as technical and cost considerations. Moreover, the continual arrival of new technologies enables new solutions.
 
@@ -628,28 +547,19 @@ Although we do not expect K-12 students to be able to develop new scientific the
 
 A focus on practices (in the plural) avoids the mistaken impression that there is one distinctive approach common to all science—a single “scientific method.”
 
-Page 49
-Suggested Citation: "3 Dimension 1: Scientific and Engineering Practices." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-PRACTICES FOR K-12 CLASSROOMS
+** PRACTICES FOR K-12 CLASSROOMS
 
 The K-12 practices described in this chapter are derived from those that scientists and engineers actually engage in as part of their work. We recognize that students cannot reach the level of competence of professional scientists and engineers, any more than a novice violinist is expected to attain the abilities of a virtuoso. Yet students’ opportunities to immerse themselves in these practices and to explore why they are central to science and engineering are critical to appreciating the skill of the expert and the nature of his or her enterprise.
 
 We consider eight practices to be essential elements of the K-12 science and engineering curriculum:
 
 1. Asking questions (for science) and defining problems (for engineering)
-
 2. Developing and using models
-
 3. Planning and carrying out investigations
-
 4. Analyzing and interpreting data
-
 5. Using mathematics and computational thinking
-
 6. Constructing explanations (for science) and designing solutions (for engineering)
-
 7. Engaging in argument from evidence
-
 8. Obtaining, evaluating, and communicating information
 
 In the eight subsections that follow, we address in turn each of these eight practices in some depth. Each discussion describes the practice, articulates the major competencies that students should have by the end of 12th grade (“Goals”), and sketches how their competence levels might progress across the preceding grades (“Progression”). These sketches are based on the committee’s judgment, as there is very little research evidence as yet on the developmental trajectory of each of these practices. The overall objective is that students develop both the facility and the inclination to call on these practices, separately or in combination, as needed to support their learning and to demonstrate their understanding of science and engineering. Box 3-2 briefly contrasts the role of each practice’s manifestation in science with its counterpart in engineering. In doing science or engineering, the practices are used iteratively and in combination; they should not be seen as a linear sequence of steps to be taken in the order presented.
@@ -1012,7 +922,7 @@ PROGRESSION
 
 The study of science and engineering should produce a sense of the process of argument necessary for advancing and defending a new idea or an explanation of a phenomenon and the norms for conducting such arguments. In that spirit, students should argue for the explanations they construct, defend their interpretations of the associated data, and advocate for the designs they propose. Meanwhile, they should learn how to evaluate critically the scientific arguments of others and present counterarguments. Learning to argue scientifically offers students not only an opportunity to use their scientific knowledge in justifying an explanation and in identifying the weaknesses in others’ arguments but also to build their own knowledge and understanding. Constructing and critiquing arguments are both a core process of science and one that supports science education, as research suggests that interaction with others is the most cognitively effective way of learning [31-33].
 
-Young students can begin by constructing an argument for their own interpretation of the phenomena they observe and of any data they collect. They need instructional support to go beyond simply making claims—that is, to include reasons or references to evidence and to begin to distinguish evidence from opinion. As they grow in their ability to construct scientific arguments, students can draw on a wider range of reasons or evidence, so that their arguments become more sophisticated. In addition, they should be expected to discern what aspects of the evidence are potentially significant for supporting or refuting a particular argument.
+Young students can begin by constructing an argument for their own interpretation of the phenomena they observe and of any data they collect. They need instructional support to go beyond simply making claims—that is, to include reasons or ** references to evidence and to begin to distinguish evidence from opinion. As they grow in their ability to construct scientific arguments, students can draw on a wider range of reasons or evidence, so that their arguments become more sophisticated. In addition, they should be expected to discern what aspects of the evidence are potentially significant for supporting or refuting a particular argument.
 
 Students should begin learning to critique by asking questions about their own findings and those of others. Later, they should be expected to identify possible weaknesses in either data or an argument and explain why their criticism is justified. As they become more adept at arguing and critiquing, they should be introduced to the language needed to talk about argument, such as claim, reason, data, etc. Exploration of historical episodes in science can provide opportunities for students to identify the ideas, evidence, and arguments of professional scientists. In so doing, they should be encouraged to recognize the criteria used to judge claims for new knowledge and the formal means by which scientific ideas are evaluated today. In particular, they should see how the practice of peer review and independent verification of claimed experimental results help to maintain objectivity and trust in science.
 
@@ -1094,7 +1004,7 @@ Science is replete with ideas that once seemed promising but have not withstood 
 
 Engagement in modeling and in critical and evidence-based argumentation invites and encourages students to reflect on the status of their own knowledge and their understanding of how science works. And as they involve themselves in the practices of science and come to appreciate its basic nature, their level of sophistication in understanding how any given practice contributes to the scientific enterprise can continue to develop across all grade levels.
 
-REFERENCES
+** REFERENCES
 
 1. Layton, D. (1973). Science for the People: The Origins of the School Science Curriculum in England. London, England: Allen & Unwin.
 
@@ -1392,7 +1302,7 @@ INTERCONNECTIONS BETWEEN CROSSCUTTING CONCEPTS AND DISCIPLINARY CORE IDEAS
 Students’ understanding of these crosscutting concepts should be reinforced by repeated use of them in the context of instruction in the disciplinary core ideas presented in Chapters 5-8. In turn, the crosscutting concepts can provide a connective structure that supports students’ understanding of sciences as disciplines and that facilitates students’ comprehension of the phenomena under study in particular disciplines. Thus these crosscutting concepts should not be taught in isolation from the examples provided in the disciplinary context. Moreover, use of a common language for these concepts across disciplines will help students to recognize that the same concept is relevant across different contexts.
 
 
-REFERENCES
+** REFERENCES
 
 1. American Association for the Advancement of Science. (1989). Science for All Americans. Project 2061. New York: Oxford University Press. Available: http://www.project2061.org/publications/sfaa/online/sfaatoc.htm [March 2011].
 
@@ -1934,7 +1844,7 @@ Knowledge of quantum physics enabled the development of semiconductors, computer
 
 Page 138
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. National Research Council. (1996). National Science Education Standards. National Committee for Science Education Standards and Assessment. Washington, DC: National Academy Press.
 
@@ -2402,7 +2312,7 @@ Humans depend on the living world for the resources and other benefits provided 
 
 Page 168
 Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. National Academy of Sciences and Institute of Medicine. (2008). Science, Evolution, and Creationism. Washington, DC: The National Academies Press.
 
@@ -2899,7 +2809,7 @@ By the end of grade 12. Global climate models are often used to understand the p
 
 Page 199
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. Earth Science Literacy Initiative. (2010). Earth Science Literacy Principles: The Big Ideas and Supporting Concepts of Earth Science. Arlington, VA: National Science Foundation. Available: http://www.earthscienceliteracy.org/es_literacy_6may10_.pdf [June 2011].
 
@@ -3130,7 +3040,7 @@ Page 214
 Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 By the end of grade 12. Modern civilization depends on major technological systems, including those related to agriculture, health, water, energy, transportation, manufacturing, construction, and communications. Engineers continuously modify these technological systems by applying scientific knowledge and engineering design practices to increase benefits while decreasing costs and risks. Widespread adoption of technological innovations often depends on market forces or other societal demands, but it may also be subject to evaluation by scientists and engineers and to eventual government regulation. New technologies can have deep impacts on society and the environment, including some that were not anticipated or that may build up over time to a level that requires attention or mitigation. Analysis of costs, environmental impacts, and risks, as well as of expected benefits, is a critical aspect of decisions about technology use.
 
-REFERENCES
+** REFERENCES
 
 1. National Academy of Engineering. (2010). Standards for K-12 Engineering Education? Committee on Standards for K-12 Engineering Education. Washington, DC: The National Academies Press.
 
@@ -3369,7 +3279,7 @@ at rest, that one must provide at least this energy to break the molecule apart,
 
 Boundary Statement. The following topics are not required: the structures within protons and neutrons, the existence of quarks, and the relationship between (a) the strong forces between quarks and (b) the “strong nuclear” force between protons and neutrons.
 
-REFERENCES
+** REFERENCES
 
 1. National Research Council. (2007). Taking Science to School: Learning and Teaching Science in Grades K-8. Committee on Science Learning, Kindergarten Through Eighth Grade. R.A. Duschl, H.A. Schweingruber, and A.W. Shouse (Eds.). Board on Science Education, Center for Education. Division of Behavioral and Social Sciences and Education. Washington, DC: The National Academies Press.
 
@@ -3705,7 +3615,7 @@ Furthermore, because these changes are needed across the entire science educatio
 
 Page 266
 Suggested Citation: "10 Implementation: Curriculum, Instruction, Teacher Development, and Assessment." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. National Research Council. (2001). Knowing What Students Know: The Science and Design of Education Assessment. Committee on the Foundations of Assessment. J.W. Pellegrino, N. Chudowsky, and R. Glaser (Eds.). Board on Testing and Assessment, Center for Education. Division of Behavioral and Social Sciences and Education. Washington, DC: National Academy Press.
 
@@ -4142,7 +4052,7 @@ public displays of achievement that are required in schools [66]. As Delpit has 
 
 Page 291
 Suggested Citation: "11 Equity and Diversity in Science and Engineering Education." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. McDermott, R., and Weber, V. (1998). When is math or science? In J.G. Greeno and S.V. Goldman (Eds.), Thinking Practices in Mathematics and Science Learning (pp. 321-339). Mahwah, NJ: Lawrence Erlbaum Associates.
 
@@ -4427,7 +4337,7 @@ development of competence and confidence as science learners. To ensure equity i
 
 Page 309
 Suggested Citation: "12 Guidance for Standards Developers." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. Common Core State Standards Initiative. (2011). Common Core State Standards Initiative Home Page. Available: http://www.corestandards.org/ [June 2011].
 
@@ -4692,7 +4602,7 @@ Perhaps most important, research is needed on classroom-level contexts, material
 
 Page 326
 Suggested Citation: "13 Looking Toward the Future: Research and Development to Inform K-12 Science Education Standards." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. National Research Council. (2004). Learning and Instruction: A SERP Research Agenda. Panel on Learning and Instruction. M.S. Donovan and J.W. Pellegrino (Eds.). Division of Behavioral and Social Sciences and Education. Washington, DC: The National Academies Press.
 
@@ -5061,7 +4971,7 @@ Vermont Department of Education
 
 Wisconsin Department of Public Instruction
 
-REFERENCES
+** REFERENCES
 
 1. National Research Council. (1996). National Science Education Standards. National Committee for Science Education Standards and Assessment. Washington, DC: National Academy Press.
 
@@ -5072,13 +4982,13 @@ National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for
 
 * B
 
-BIBLIOGRAPHY OF REFERENCES CONSULTED ON TEACHING AND LEARNING
+BIBLIOGRAPHY OF ** REFERENCES CONSULTED ON TEACHING AND LEARNING
 
-The committee consulted a variety of references throughout the development of the framework, not all of which are cited explicitly in the report itself. This appendix lists some of the additional references the committee used to develop the practices, crosscutting concepts, and core ideas and to construct the grade band endpoints. This is certainly not an exhaustive list of all of the references relevant to teaching and learning in science. Rather, it is intended to provide a sense of the range of research literature the committee considered.
+The committee consulted a variety of ** references throughout the development of the framework, not all of which are cited explicitly in the report itself. This appendix lists some of the additional ** references the committee used to develop the practices, crosscutting concepts, and core ideas and to construct the grade band endpoints. This is certainly not an exhaustive list of all of the ** references relevant to teaching and learning in science. Rather, it is intended to provide a sense of the range of research literature the committee considered.
 
-REFERENCES FOR PRACTICES
+** REFERENCES FOR PRACTICES
 
-In addition to those references cited in Chapter 3, the following references were consulted to inform the committee’s selection of practices, the definitions for what the practices can look like in the classroom, and the committee’s arguments about the feasibility of young learners engaging in scientific practices.
+In addition to those ** references cited in Chapter 3, the following ** references were consulted to inform the committee’s selection of practices, the definitions for what the practices can look like in the classroom, and the committee’s arguments about the feasibility of young learners engaging in scientific practices.
 
 Berland, L.K., and McNeill, K.L. (2010). A learning progression for scientific argumentation: Understanding student work and designing supportive instructional contexts. Science Education, 94(5), 765-793.
 
@@ -5087,7 +4997,7 @@ Berland, L.K., and Reiser, B.J. (2009). Making sense of argumentation and explan
 Berland, L.K., and Reiser, B.J. (2011). Classroom communities’ adaptations of the practice of scientific argumentation. Science Education, 95(2), 191-216.
 
 Page 348
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Lehrer, R., and Schauble, L. (2006). Scientific thinking and science literacy: Supporting development in learning in contexts. In W. Damon, R.M. Lerner, K.A. Renninger, and I.E. Sigel (Eds.), Handbook of Child Psychology, Sixth Edition (vol. 4). Hoboken, NJ: John Wiley and Sons.
 
 Lehrer, R., Schauble, L., and Lucas, D. (2008). Supporting development of the epistemology of inquiry. Cognitive Development, 23(4), 512-529.
@@ -5108,12 +5018,12 @@ Simon, S., Erduran, S., and Osborne, J. (2006). Learning to teach argumentation:
 
 Windschitl, M., Thompson, J., and Braaten, M. (2008). Beyond the scientific method: Model-based inquiry as a new paradigm of preference for school science investigations. Science Education, 92(5), 941-967.
 
-REFERENCES FOR DISCIPLINARY CORE IDEAS
+** REFERENCES FOR DISCIPLINARY CORE IDEAS
 
-The committee consulted the references below to inform the development of the core ideas and their components and to develop the grade band endpoints. The research evidence was considered to determine which ideas students might be able to engage with at a given grade band given appropriate instructional support, as well as where they might have difficulty or hold preconceptions that conflict with scientific explanations. The committee also reviewed draft documents from the Massachusetts Department of Education compiled to support science standards that are informed by research on learning progressions.
+The committee consulted the ** references below to inform the development of the core ideas and their components and to develop the grade band endpoints. The research evidence was considered to determine which ideas students might be able to engage with at a given grade band given appropriate instructional support, as well as where they might have difficulty or hold preconceptions that conflict with scientific explanations. The committee also reviewed draft documents from the Massachusetts Department of Education compiled to support science standards that are informed by research on learning progressions.
 
 Page 349
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Physical Sciences
 
 Ashbrook, P. (2008). Air is a substance. Science and Children, 46(4), 12-13.
@@ -5145,7 +5055,7 @@ Catley, K., Lehrer, R., and Reiser, B. (2005). Tracing a Prospective Learning Pr
 Demastes, S.S., Good, R.G., and Peebles, P. (1995). Students’ conceptual ecologies and the process of conceptual change in evolution. Science Education, 79(6), 637-666.
 
 Page 350
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Evans, E.M. (2001). Cognitive and contextual factors in the emergence of diverse belief systems: Creation versus evolution. Cognitive Psychology, 42, 217-266.
 
 Freyberg, P., and Osborne, R. (1985). Learning in Science: The Implications of Children’s Science. Portsmouth, NH: Heinemann.
@@ -5173,7 +5083,7 @@ Lehrer, R., and Schauble, L. (2010a). Seeding Evolutionary Thinking by Engaging 
 Lehrer, R., and Schauble, L. (2010b). What kind of explanation is a model? In M.K. Stein and L. Kucan (Eds.), Instructional Explanations in the Disciplines (pp. 9-22). New York: Springer.
 
 Page 351
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Lehrer, R., Carpenter, S., Schauble, L., and Putz, A. (2000). The inter-related development of inscriptions and conceptual understanding. In P. Cobb, E. Yackel, and K. McClain (Eds.), Symbolizing and Communicating in Mathematics Classrooms: Perspectives on Discourse, Tools, and Instructional Design (pp. 325-360). Mahwah, NJ: Lawrence Erlbaum Associates.
 
 Lehrer, R., Jaslow, L., and Curtis, C. (2003). Developing an understanding of measurement in the elementary grades. In D.H. Clements and G. Bright (Eds.), Learning and Teaching Measurement: 2003 Yearbook (pp. 100-121). Reston, VA: National Council of Teachers of Mathematics.
@@ -5199,7 +5109,7 @@ Tabak, I., and Reiser, B.J. (2008). Software-realized inquiry support for cultiv
 Zuckerman, G.A., Chudinova, E.V., and Khavkin, E.E. (1998). Inquiry as a pivotal element of knowledge acquisition within the Vygotskian paradigm: Building a science curriculum for the elementary school. Cognition and Instruction, 16(2), 201-233.
 
 Page 352
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Earth and Space Sciences
 
 Anderson, C.W. (March, 2010). Learning Progressions for Environmental Science Literacy.
@@ -5231,7 +5141,7 @@ Schauble, L., Glaser, R., Duschl, R., Schulze, S., and John, J. (1995). Students
 Uttal, D.H. (2005). Spatial symbols and spatial thought: Cross-cultural, developmental, and historical perspectives on the relation between map use and spatial cognition. In L. Namy (Ed.), Symbol Use and Symbolic Representation: Developmental and Comparative Perspectives (pp. 3-23). Mahwah, NJ: Lawrence Erlbaum Associates.
 
 Page 353
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Uttal, D.H., Fisher, J.A., and Taylor, H.A. (2006). Words and maps: Children’s mental models of spatial information acquired from maps and from descriptions. Developmental Science, 9(2), 221-235.
 
 Vosniadou, S., and Brewer, W. (1994). Mental models of the day and night cycle. Cognitive Science, 18, 123-183.
@@ -5259,7 +5169,7 @@ Lehrer, R., and Schauble, L. (1998). Reasoning about structure and function: Chi
 Lehrer, R., and Schauble, L. (2000). Inventing data structures for representational purposes: Elementary grade students’ classification models. Mathematical Thinking and Learning, 2(1&2), 51-74.
 
 Page 354
-Suggested Citation: "Appendix B: Bibliography of References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
+Suggested Citation: "Appendix B: Bibliography of ** References Consulted on Teaching and Learning." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Penner, D., Giles, N.D., Lehrer, R., and Schauble, L. (1997). Building functional models: Designing an elbow. Journal of Research in Science Teaching, 34(2), 125-143.
 
 Penner, D.E., Lehrer, R., and Schauble, L. (1998). From physical models to biomechanical systems: A design-based modeling approach. Journal of the Learning Sciences, 7(3&4), 429-449.
