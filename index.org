@@ -1,4 +1,4 @@
-#+title: text.org
+#+title: NGSS Framework (annotated)
 
 * SUMMARY
 
@@ -1301,7 +1301,7 @@ CORE AND COMPONENT IDEAS IN THE PHYSICAL SCIENCES
     - PS2.C: Stability and Instability in Physical Systems
 - Core Idea PS3: Energy
     - PS3.A: Definitions of Energy
-    - PS3.B: [Conservation of Energy] and Energy Transfer
+    - PS3.B: Conservation of Energy and Energy Transfer
     - PS3.C: Relationship Between Energy and Forces
     - PS3.D: Energy in Chemical Processes and Everyday Life
 - Core Idea PS4: Waves and Their Applications in Technologies for Information Transfer
@@ -1356,7 +1356,7 @@ a change of state). Such changes are generally easier to reverse (return to orig
 
 “Collision theory” provides a qualitative model for explaining the rates of chemical reactions. Higher rates occur at higher temperatures because atoms are typically moving faster and thus collisions are more frequent; also, a larger fraction of the collisions have sufficient energy to initiate the process. Although a solution or a gas may have constant chemical composition—that is, be in a steady state—chemical reactions may be occurring within it that are dynamically balanced with reactions in opposite directions proceeding at equal rates.
 
-Any [chemical process] involves a change in [chemical bonds] and the related [bond energies] and thus in the total [chemical binding energy]. This change is matched by a difference between the total [kinetic energy] of the set of reactant molecules before the collision and that of the set of product molecules after the collision ([[conservation of energy]]). Some reactions [release energy] (e.g., burning fuel in the presence of oxygen), and others require energy input (e.g., synthesis of sugars from carbon dioxide and water).
+Any [chemical process] involves a change in [chemical bonds] and the related [bond energies] and thus in the total [chemical binding energy]. This change is matched by a difference between the total [kinetic energy] of the set of reactant molecules before the collision and that of the set of product molecules after the collision (conservation of energy). Some reactions [release energy] (e.g., burning fuel in the presence of oxygen), and others require energy input (e.g., synthesis of sugars from carbon dioxide and water).
 
 Understanding [chemical reactions] and the [properties of elements] is essential not only to the physical sciences but also is foundational knowledge for the life sciences and the earth and space sciences. The [cycling of matter] and associated transfers of energy in systems, of any scale, depend on physical and chemical processes. The reactivity of [hydrogen ions] gives rise to many biological and geophysical phenomena. The capacity of [carbon] atoms to form the backbone of extended molecular structures is essential to the chemistry of life. The [carbon cycle]involves transfers between carbon in the atmosphere, in the form of [carbon dioxide], and carbon in living matter or formerly living matter (including [fossil fuels]). The proportion of oxygen molecules (i.e., oxygen in the form O2) in the atmosphere also changes in this cycle.
 
@@ -1380,7 +1380,7 @@ Phenomena involving nuclei are important to understand, as they explain the form
 
 The [strong nuclear interaction] provides the primary force that holds nuclei together and determines [nuclear binding energies]. Without it, the [electromagnetic] forces between protons would make all nuclei other than hydrogen unstable. Nuclear processes mediated by these interactions include [fusion], [fission], and the [radioactive decays] of unstable nuclei. These processes involve changes in nuclear binding energies and masses (as described by E = mc2), and typically they release much more energy per atom involved than do chemical processes.
 
-[[Nuclear fusion]] is a process in which a collision of two small nuclei eventually results in the formation of a single more massive nucleus with greater net binding energy and hence a release of energy. It occurs only under conditions of extremely high temperature and pressure. [[Nuclear fusion]] occurring in the cores of stars provides the energy released (as light) from those stars. The [Big Bang] produced matter in the form of hydrogen and smaller amounts of [helium] and [lithium]. Over time, stars (including [supernova] explosions) have produced and dispersed all the more massive atoms, starting from primordial low-mass elements, chiefly hydrogen.
+[Nuclear fusion] is a process in which a collision of two small nuclei eventually results in the formation of a single more massive nucleus with greater net binding energy and hence a release of energy. It occurs only under conditions of extremely high temperature and pressure. [Nuclear fusion] occurring in the cores of stars provides the energy released (as light) from those stars. The [Big Bang] produced matter in the form of hydrogen and smaller amounts of [helium] and [lithium]. Over time, stars (including [supernova] explosions) have produced and dispersed all the more massive atoms, starting from primordial low-mass elements, chiefly hydrogen.
 
 [Nuclear fission] is a process in which a massive nucleus splits into two or more smaller nuclei, which fly apart at high energy. The produced nuclei are often not stable and undergo subsequent radioactive decays. A common fission fragment is an [alpha particle], which is just another name for a helium nucleus, given before this type of “radiation” was identified.
 
