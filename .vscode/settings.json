@@ -10,6 +10,7 @@
         "Lewenstein",
         "Mathematization",
         "NAEP",
+        "NGSS",
         "NSES",
         "NSTA",
         "NSTA’s",
@@ -19,5 +20,6 @@
         "scatterplots",
         "Schweingruber",
         "Shouse"
-    ]
+    ],
+    "r.lsp.promptToInstall": false
 }

@@ -1,6 +1,9 @@
 #+title: NGSS Framework (annotated)
 
 * SUMMARY
+:PROPERTIES:
+:UNNUMBERED: t 
+:END:
 
 Science, engineering, and technology permeate nearly every facet of modern life, and they also hold the key to meeting many of humanity’s most pressing current and future challenges. Yet too few U.S. workers have strong backgrounds in these fields, and many people lack even fundamental knowledge of them. This national trend has created a widespread call for a new approach to K-12 science education in the United States.
 
