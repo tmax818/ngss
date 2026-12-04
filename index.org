@@ -1621,15 +1621,11 @@ All electromagnetic radiation travels through a vacuum at the same speed, called
 
 Any object emits a spectrum of electromagnetic radiation that depends on its temperature. In addition, atoms of each element emit and preferentially absorb characteristic frequencies of light. These spectral lines allow identification of the presence of the element, even in microscopic quantities or for remote objects, such as a star. Nuclear transitions that emit or absorb gamma radiation also have distinctive gamma ray wavelengths, a phenomenon that can be used to identify and trace specific radioactive isotopes.
 
-Grade Band Endpoints for PS4.B
+**** Grade Band Endpoints for PS4.B
 
 By the end of grade 2. Objects can be seen only when light is available to illuminate them. Very hot objects give off light (e.g., a fire, the sun).
 
-Some materials allow light to pass through them, others allow only some light through, and others block all the light and create a dark shadow on any
-
-Page 135
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-surface beyond them (i.e., on the other side from the light source), where the light cannot reach. Mirrors and prisms can be used to redirect a light beam. (Boundary: The idea that light travels from place to place is developed through experiences with light sources, mirrors, and shadows, but no attempt is made to discuss the speed of light.)
+Some materials allow light to pass through them, others allow only some light through, and others block all the light and create a dark shadow on any surface beyond them (i.e., on the other side from the light source), where the light cannot reach. Mirrors and prisms can be used to redirect a light beam. (Boundary: The idea that light travels from place to place is developed through experiences with light sources, mirrors, and shadows, but no attempt is made to discuss the speed of light.)
 
 By the end of grade 5. A great deal of light travels through space to Earth from the sun and from distant stars.
 
@@ -1645,33 +1641,23 @@ A wave model of light is useful for explaining brightness, color, and the freque
 
 By the end of grade 12. Electromagnetic radiation (e.g., radio, microwaves, light) can be modeled as a wave of changing electric and magnetic fields or as particles called photons. The wave model is useful for explaining many features of electromagnetic radiation, and the particle model explains other features. Quantum theory relates the two models. (Boundary: Quantum theory is not explained further at this grade level.)
 
-Because a wave is not much disturbed by objects that are small compared with its wavelength, visible light cannot be used to see such objects as individual
-
-Page 136
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-atoms. All electromagnetic radiation travels through a vacuum at the same speed, called the speed of light. Its speed in any other given medium depends on its wavelength and the properties of that medium.
+Because a wave is not much disturbed by objects that are small compared with its wavelength, visible light cannot be used to see such objects as individual atoms. All electromagnetic radiation travels through a vacuum at the same speed, called the speed of light. Its speed in any other given medium depends on its wavelength and the properties of that medium.
 
 When light or longer wavelength electromagnetic radiation is absorbed in matter, it is generally converted into thermal energy (heat). Shorter wavelength electromagnetic radiation (ultraviolet, X-rays, gamma rays) can ionize atoms and cause damage to living cells. Photovoltaic materials emit electrons when they absorb light of a high-enough frequency.
 
 Atoms of each element emit and absorb characteristic frequencies of light, and nuclear transitions have distinctive gamma ray wavelengths. These characteristics allow identification of the presence of an element, even in microscopic quantities.
 
-PS4.C: INFORMATION TECHNOLOGIES AND INSTRUMENTATION
+*** PS4.C: INFORMATION TECHNOLOGIES AND INSTRUMENTATION
 
-How are instruments that transmit and detect waves used to extend human senses?
+/How are instruments that transmit and detect waves used to extend human senses?/
 
 Understanding of waves and their interactions with matter has been used to design technologies and instruments that greatly extend the range of phenomena that can be investigated by science (e.g., telescopes, microscopes) and have many useful applications in the modern world.
 
 Light waves, radio waves, microwaves, and infrared waves are applied to communications systems, many of which use digitized signals (i.e., sent as wave pulses) as a more reliable way to convey information. Signals that humans cannot sense directly can be detected by appropriately designed devices (e.g., telescopes, cell phones, wired or wireless computer networks). When in digitized form, information can be recorded, stored for future recovery, and transmitted over long distances without significant degradation.
 
+Medical imaging devices collect and interpret signals from waves that can travel through the body and are affected by, and thus gather information about, structures and motion within it (e.g., ultrasound, X-rays). Sonar (based on sound pulses) can be used to measure the depth of the sea, and a system based on laser pulses can measure the distance to objects in space, because it is known how fast sound travels in water and light travels in a vacuum. The better the interaction of the wave with the medium is understood, the more detailed the information that can be extracted (e.g., medical imaging or astronomical observations at multiple frequencies).
 
-
-Medical imaging devices collect and interpret signals from waves that can travel through the body and are affected by, and thus gather information about, structures and motion within it (e.g., ultrasound, X-rays). Sonar (based on sound pulses) can be used to measure the depth of the sea, and a system based on laser pulses can measure the distance to objects in space, because it is
-
-Page 137
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-known how fast sound travels in water and light travels in a vacuum. The better the interaction of the wave with the medium is understood, the more detailed the information that can be extracted (e.g., medical imaging or astronomical observations at multiple frequencies).
-
-Grade Band Endpoints for PS4.C
+**** Grade Band Endpoints for PS4.C
 
 By the end of grade 2. People use their senses to learn about the world around them. Their eyes detect light, their ears detect sound, and they can feel vibrations by touch.
 
@@ -1689,8 +1675,6 @@ By the end of grade 12. Multiple technologies based on the understanding of wave
 
 Knowledge of quantum physics enabled the development of semiconductors, computer chips, and lasers, all of which are now essential components of modern imaging, communications, and information technologies. (Boundary: Details of quantum physics are not formally taught at this grade level.)
 
-Page 138
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 ** REFERENCES
 
 1. National Research Council. (1996). National Science Education Standards. National Committee for Science Education Standards and Assessment. Washington, DC: National Academy Press.
@@ -1698,7 +1682,7 @@ Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences.
 2. American Association for the Advancement of Science. (2009). Benchmarks for Science Literacy. Project 2061. Available: http://www.project2061.org/publications/bsl/online/index.php?txtRef=http%3A%2F%2Fwww%2Eproject2061%2Eorg%2Fpublications%2Fbsl%2Fdefault%2Ehtm%3FtxtRef%3D%26txtURIOld%3D%252Ftools%252Fbsl%252Fdefault%2Ehtm&txtURIOld=%2Fpublications%2Fbsl%2Fonline%2Fbolintro%2Ehtm [June 2011].
 National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://doi.org/10.17226/13165.
 
-* 6 Dimension 3 DISCIPLINARY CORE IDEAS—LIFE SCIENCES
+* Dimension 3 DISCIPLINARY CORE IDEAS—LIFE SCIENCES
 
 The life sciences focus on patterns, processes, and relationships of living organisms. Life is self-contained, self-sustaining, self-replicating, and evolving, operating according to laws of the physical world, as well as genetic programming. Life scientists use observations, experiments, hypotheses, tests, models, theory, and technology to explore how life works. The study of life ranges over scales from single molecules, through organisms and ecosystems, to the entire biosphere, that is all life on Earth. It examines processes that occur on time scales from the blink of an eye to those that happen over billions of years. Living systems are interconnected and interacting. Although living organisms respond to the physical environment or geosphere, they have also fundamentally changed Earth over evolutionary time. Rapid advances in life sciences are helping to provide biological solutions to societal problems related to food, energy, health, and environment.
 
