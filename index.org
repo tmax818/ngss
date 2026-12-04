@@ -1235,7 +1235,7 @@ BOX 5-1
 
 CORE AND COMPONENT IDEAS IN THE PHYSICAL SCIENCES
 
-- [[Core Idea PS1: Matter and Its Interactions]]
+- Core Idea PS1: Matter and Its Interactions
     - PS1.A: Structure and Properties of Matter
     - PS1.B: Chemical Reactions
     - PS1.C: Nuclear Processes
@@ -1257,25 +1257,25 @@ CORE AND COMPONENT IDEAS IN THE PHYSICAL SCIENCES
 
 /How can one explain the structure, properties, and interactions of matter?/
 
-The existence of [atoms], now supported by evidence from modern instruments, was first postulated as a model that could explain both qualitative and quantitative observations about matter (e.g., [Brownian motion], ratios of [reactants] and [products] in [chemical reactions]). [Matter] can be understood in terms of the types of atoms present and the interactions both between and within them. The [states] (i.e., [solid], [liquid], [gas], or [plasma]), properties (e.g., hardness, conductivity), and reactions (both physical and chemical) of matter can be described and predicted based on the types, interactions, and motions of the atoms within it. Chemical reactions, which underlie so many observed phenomena in living and nonliving systems alike, [conserve] the number of atoms of each type but change their arrangement into molecules. Nuclear reactions involve changes in the types of atomic nuclei present and are key to the energy release from the [sun] and the balance of [isotopes] in matter.
+The existence of atoms, now supported by evidence from modern instruments, was first postulated as a model that could explain both qualitative and quantitative observations about matter (e.g., [Brownian motion], ratios of reactants and products in chemical reactions). Matter can be understood in terms of the types of atoms present and the interactions both between and within them. The states (i.e., solid, liquid, gas, or plasma), properties (e.g., hardness, conductivity), and reactions (both physical and chemical) of matter can be described and predicted based on the types, interactions, and motions of the atoms within it. Chemical reactions, which underlie so many observed phenomena in living and nonliving systems alike, conserve the number of atoms of each type but change their arrangement into molecules. Nuclear reactions involve changes in the types of atomic nuclei present and are key to the energy release from the sun and the balance of isotopes in matter.
 
 *** PS1.A: STRUCTURE AND PROPERTIES OF MATTER
 
 /How do particles combine to form the variety of matter one observes?/
 
-While too small to be seen with visible light, atoms have substructures of their own. They have a small central region or nucleus—containing [protons] and [neutrons] — surrounded by a larger region containing [electrons]. The number of protons in the atomic nucleus ([atomic number]) is the defining characteristic of each [element]; different [isotopes] of the same element differ in the number of neutrons only. Despite the immense variation and number of substances, there are only some 100 different [stable elements].
+While too small to be seen with visible light, atoms have substructures of their own. They have a small central region or nucleus—containing protons and neutrons — surrounded by a larger region containing electrons. The number of protons in the atomic nucleus (<<<atomic number>>>) is the defining characteristic of each element; different isotopes of the same element differ in the number of neutrons only. Despite the immense variation and number of substances, there are only some 100 different stable elements.
 
-Each element has characteristic [chemical properties]. The [periodic table], a systematic representation of known elements, is organized [horizontally] by increasing atomic number and [vertically] by [families of elements] with related chemical properties. The development of the periodic table (which occurred well before atomic substructure was understood) was a major advance, as its patterns suggested and led to the identification of additional elements with particular properties. Moreover, the table’s patterns are now recognized as related to the [atom’s outermost electron patterns], which play an important role in explaining [chemical reactivity] and [bond] formation, and the periodic table continues to be a useful way to organize this information.
+Each element has characteristic chemical properties. The periodic table, a systematic representation of known elements, is organized horizontally by increasing atomic number and vertically by families of elements with related chemical properties. The development of the periodic table (which occurred well before atomic substructure was understood) was a major advance, as its patterns suggested and led to the identification of additional elements with particular properties. Moreover, the table’s patterns are now recognized as related to the atom’s outermost electron patterns, which play an important role in explaining chemical reactivity and bond formation, and the periodic table continues to be a useful way to organize this information.
 
-The [substructure] of atoms determines how they combine and rearrange to form all of the world’s substances. [Electrical attractions] and [repulsions] between [charged particles] (i.e., [atomic nuclei] and [electrons]) in matter explain the structure of atoms and the [forces] between atoms that cause them to form [molecules] (via [chemical bonds]), which range in size from two to thousands of atoms (e.g., in biological molecules such as [proteins]). Atoms also combine due to these forces to form extended structures, such as [crystals] or [metals]. The varied properties (e.g., [hardness], [conductivity]) of the [materials] one encounters, both natural and manufactured, can be understood in terms of the atomic and molecular constituents present and the forces within and between them.
+The substructure of atoms determines how they combine and rearrange to form all of the world’s substances. Electrical attractions and repulsions between charged particles (i.e., atomic nuclei and electrons) in matter explain the structure of atoms and the forces between atoms that cause them to form molecules (via chemical bonds), which range in size from two to thousands of atoms (e.g., in biological molecules such as proteins). Atoms also combine due to these forces to form extended structures, such as crystals or metals. The varied properties (e.g., hardness, conductivity) of the materials one encounters, both natural and manufactured, can be understood in terms of the atomic and molecular constituents present and the forces within and between them.
 
-Within matter, atoms and their constituents are constantly in motion. The arrangement and motion of atoms vary in characteristic ways, depending on the substance and its current state (e.g., solid, liquid). [Chemical composition], [temperature], and [pressure] affect such arrangements and [motions] of atoms, as well as the ways in which they [interact]. Under a given set of conditions, the state and some properties (e.g., [density], [elasticity], [viscosity]) are the same for different bulk quantities of a [substance], whereas other properties (e.g., [volume], [mass]) provide [measures] of the size of the sample at hand.
+Within matter, atoms and their constituents are constantly in motion. The arrangement and motion of atoms vary in characteristic ways, depending on the substance and its current state (e.g., solid, liquid). Chemical composition, temperature, and pressure affect such arrangements and motions of atoms, as well as the ways in which they interact. Under a given set of conditions, the state and some properties (e.g., [density], [elasticity], [viscosity]) are the same for different bulk quantities of a [substance], whereas other properties (e.g., [volume], [mass]) provide [measures] of the size of the sample at hand.
 
 Materials can be characterized by their [intensive] measureable properties. Different materials with different properties are suited to different uses. The ability to image and manipulate placement of individual atoms in tiny structures allows for the [design] of new types of materials with particular desired [functionality] (e.g., [plastics], [nanoparticles]). Moreover, the modern explanation of how particular atoms influence the properties of materials or molecules is critical to understanding the physical and chemical functioning of biological systems.
 
 **** Grade Band Endpoints for PS1.A
 
-*By the end of grade 2.* Different [kinds of matter] exist (e.g., [wood], [metal], [water]), and many of them can be either [solid] or [liquid], depending on [temperature]. Matter can be described and classified by its [observable properties] (e.g., [visual], [aural], [textural]), by its uses, and by whether it occurs naturally or is manufactured. Different properties are suited to different purposes. A great variety of objects can be built up from a small set of pieces (e.g., blocks, construction sets). Objects or samples of a substance can be [weighed], and their [size] can be described and measured. (Boundary: volume is introduced only for liquid measure.)
+*By the end of grade 2.* Different [kinds of matter] exist (e.g., wood, metal, water), and many of them can be either solid or liquid, depending on temperature. Matter can be described and classified by its [observable properties (e.g., [visual], [aural], [textural]), by its uses, and by whether it occurs naturally or is manufactured. Different properties are suited to different purposes. A great variety of objects can be built up from a small set of pieces (e.g., blocks, construction sets). Objects or samples of a substance can be [weighed], and their [size] can be described and measured. (Boundary: volume is introduced only for liquid measure.)
 
 *By the end of grade 5.* Matter of any type can be subdivided into [particles] that are too small to see, but even then the matter still exists and can be detected by other means (e.g., by weighing or by its effects on other objects). For example, a model showing that gases are made from matter particles that are too small to see and are moving freely around in space can explain many observations, including the inflation and shape of a balloon; the effects of air on larger particles or objects (e.g., leaves in wind, dust suspended in air); and the appearance of visible scale water droplets in [condensation], fog, and, by extension, also in clouds or the contrails of a jet. The amount (weight) of [matter is conserved] when it changes form, even in transitions in which it seems to vanish (e.g., sugar in solution, evaporation in a closed container). Measurements of a variety of properties (e.g., [hardness], [reflectivity]) can be used to identify particular materials. (Boundary: At this grade level, mass and weight are not distinguished, and no attempt is made to define the unseen particles or explain the atomic-scale mechanism of evaporation and condensation.)
 
@@ -1300,9 +1300,9 @@ a change of state). Such changes are generally easier to reverse (return to orig
 
 “Collision theory” provides a qualitative model for explaining the rates of chemical reactions. Higher rates occur at higher temperatures because atoms are typically moving faster and thus collisions are more frequent; also, a larger fraction of the collisions have sufficient energy to initiate the process. Although a solution or a gas may have constant chemical composition—that is, be in a steady state—chemical reactions may be occurring within it that are dynamically balanced with reactions in opposite directions proceeding at equal rates.
 
-Any [chemical process] involves a change in [chemical bonds] and the related [bond energies] and thus in the total [chemical binding energy]. This change is matched by a difference between the total [kinetic energy] of the set of reactant molecules before the collision and that of the set of product molecules after the collision (conservation of energy). Some reactions [release energy] (e.g., burning fuel in the presence of oxygen), and others require energy input (e.g., synthesis of sugars from carbon dioxide and water).
+Any chemical process involves a change in chemical bonds and the related bond energies and thus in the total chemical binding energy. This change is matched by a difference between the total kinetic energy of the set of reactant molecules before the collision and that of the set of product molecules after the collision (conservation of energy). Some reactions [release energy] (e.g., burning fuel in the presence of oxygen), and others require energy input (e.g., synthesis of sugars from carbon dioxide and water).
 
-Understanding [chemical reactions] and the [properties of elements] is essential not only to the physical sciences but also is foundational knowledge for the life sciences and the earth and space sciences. The [cycling of matter] and associated transfers of energy in systems, of any scale, depend on physical and chemical processes. The reactivity of [hydrogen ions] gives rise to many biological and geophysical phenomena. The capacity of [carbon] atoms to form the backbone of extended molecular structures is essential to the chemistry of life. The [carbon cycle]involves transfers between carbon in the atmosphere, in the form of [carbon dioxide], and carbon in living matter or formerly living matter (including [fossil fuels]). The proportion of oxygen molecules (i.e., oxygen in the form O2) in the atmosphere also changes in this cycle.
+Understanding [chemical reactions] and the [properties of elements] is essential not only to the physical sciences but also is foundational knowledge for the life sciences and the earth and space sciences. The cycling of matter and associated transfers of energy in systems, of any scale, depend on physical and chemical processes. The reactivity of hydrogen ions gives rise to many biological and geophysical phenomena. The capacity of carbon atoms to form the backbone of extended molecular structures is essential to the chemistry of life. The c arbon cycleinvolves transfers between carbon in the atmosphere, in the form of [carbon dioxide], and carbon in living matter or formerly living matter (including [fossil fuels]). The proportion of oxygen molecules (i.e., oxygen in the form O2) in the atmosphere also changes in this cycle.
 
 **** Grade Band Endpoints for PS1.B
 
@@ -1418,7 +1418,7 @@ By the end of grade 12. [Newton’s law of universal gravitation] and [Coulomb�
 
 *** PS2.C: STABILITY AND INSTABILITY IN PHYSICAL SYSTEMS
 
-Why are some physical systems more stable than others?
+/Why are some physical systems more stable than others?/
 
 Events and processes in a system typically involve multiple interactions occurring simultaneously or in sequence. The system’s stability or instability and its rate of evolution depend on the balance or imbalance among these multiple effects.
 
@@ -1444,55 +1444,43 @@ When a system has a great number of component pieces, one may not be able to pre
 
 ** Core Idea PS3 Energy
 
-How is energy transferred and conserved?
+/How is energy transferred and conserved?/
 
 Interactions of objects can be explained and predicted using the concept of transfer of energy from one object or system of objects to another. The total energy within a defined system changes only by the transfer of energy into or out of the system.
 
-PS3.A: DEFINITIONS OF ENERGY
+*** PS3.A: DEFINITIONS OF ENERGY
 
-What is energy?
+/What is energy?/
 
-That there is a single quantity called energy is due to the remarkable fact that a system’s total energy is conserved. Regardless of the quantities of energy transferred
-
-Page 121
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-between subsystems and stored in various ways within the system, the total energy of a system changes only by the amount of energy transferred into and out of the system.
+That there is a single quantity called energy is due to the remarkable fact that a system’s total energy is conserved. Regardless of the quantities of energy transferred between subsystems and stored in various ways within the system, the total energy of a system changes only by the amount of energy transferred into and out of the system.
 
 At the macroscopic scale, energy manifests itself in multiple phenomena, such as motion, light, sound, electrical and magnetic fields, and thermal energy. Historically, different units were introduced for the energy present in these different phenomena, and it took some time before the relationships among them were recognized. Energy is best understood at the microscopic scale, at which it can be modeled as either motions of particles or as stored in force fields (electric, magnetic, gravitational) that mediate interactions between particles. This last concept includes electromagnetic radiation, a phenomenon in which energy stored in fields moves across space (light, radio waves) with no supporting matter medium.
 
-Motion energy is also called kinetic energy; defined in a given reference frame, it is proportional to the mass of the moving object and grows with the square of its speed. Matter at any temperature above absolute zero contains thermal energy. Thermal energy is the random motion of particles (whether vibrations in solid matter or molecules or free motion in a gas), this energy is distributed among all the particles in a system through collisions and interactions at a distance. In contrast, a sound wave is a moving pattern of particle vibrations that transmits energy through a medium.
+Motion energy is also called <<<kinetic energy>>>; defined in a given reference frame, it is proportional to the mass of the moving object and grows with the square of its speed. Matter at any temperature above absolute zero contains thermal energy. <<<Thermal energy>>> is the random motion of particles (whether vibrations in solid matter or molecules or free motion in a gas), this energy is distributed among all the particles in a system through collisions and interactions at a distance. In contrast, a sound wave is a moving pattern of particle vibrations that transmits energy through a medium.
 
 Electric and magnetic fields also contain energy; any change in the relative positions of charged objects (or in the positions or orientations of magnets) changes the fields between them and thus the amount of energy stored in those fields. When a particle in a molecule of solid matter vibrates, energy is continually being transformed back and forth between the energy of motion and the energy stored in the electric and magnetic fields within the matter. Matter in a stable form minimizes the stored energy in the electric and magnetic fields within it; this defines the equilibrium positions and spacing of the atomic nuclei in a molecule or an extended solid and the form of their combined electron charge distributions (e.g., chemical bonds, metals).
 
-Energy stored in fields within a system can also be described as potential energy. For any system where the stored energy depends only on the spatial configuration of the system and not on its history, potential energy is a useful concept (e.g., a massive object above Earth’s surface, a compressed or stretched spring). It is defined as a difference in energy compared to some arbitrary reference configuration of a system. For example, lifting an object increases the stored energy in the gravitational field between that object and Earth (gravitational potential energy)
-
-Page 122
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-compared to that for the object at Earth’s surface; when the object falls, the stored energy decreases and the object’s kinetic energy increases. When a pendulum swings, some stored energy is transformed into kinetic energy and back again into stored energy during each swing. (In both examples energy is transferred out of the system due to collisions with air and for the pendulum also by friction in its support.) Any change in potential energy is accompanied by changes in other forms of energy within the system, or by energy transfers into or out of the system.
-
-
+Energy stored in fields within a system can also be described as <<<potential energy>>>. For any system where the stored energy depends only on the spatial configuration of the system and not on its history, potential energy is a useful concept (e.g., a massive object above Earth’s surface, a compressed or stretched spring). It is defined as *a difference in energy compared to some arbitrary reference configuration of a system.* For example, lifting an object increases the stored energy in the gravitational field between that object and Earth (gravitational potential energy) compared to that for the object at Earth’s surface; when the object falls, the stored energy decreases and the object’s kinetic energy increases. When a pendulum swings, some stored energy is transformed into kinetic energy and back again into stored energy during each swing. (In both examples energy is transferred out of the system due to collisions with air and for the pendulum also by friction in its support.) Any change in potential energy is accompanied by changes in other forms of energy within the system, or by energy transfers into or out of the system.
 
 Electromagnetic radiation (such as light and X-rays) can be modeled as a wave of changing electric and magnetic fields. At the subatomic scale (i. e., in quantum theory), many phenomena involving electromagnetic radiation (e.g., photoelectric effect) are best modeled as a stream of particles called photons. Electromagnetic radiation from the sun is a major source of energy for life on Earth.
 
 The idea that there are different forms of energy, such as thermal energy, mechanical energy, and chemical energy, is misleading, as it implies that the nature of the energy in each of these manifestations is distinct when in fact they all are ultimately, at the atomic scale, some mixture of kinetic energy, stored energy, and radiation. It is likewise misleading to call sound or light a form of energy; they are phenomena that, among their other properties, transfer energy from place to place and between objects.
 
-Grade Band Endpoints for PS3.A
+**** Grade Band Endpoints for PS3.A
 
 By the end of grade 2. [Intentionally left blank.]
 
 By the end of grade 5. The faster a given object is moving, the more energy it possesses. Energy can be moved from place to place by moving objects or through sound, light, or electric currents. (Boundary: At this grade level, no attempt is made to give a precise or complete definition of energy.)
 
-Page 123
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 At the macroscopic scale, energy manifests itself in multiple phenomena, such as motion, light, sound, electrical and magnetic fields, and thermal energy.
 
 By the end of grade 8. Motion energy is properly called kinetic energy; it is proportional to the mass of the moving object and grows with the square of its speed. A system of objects may also contain stored (potential) energy, depending on their relative positions. For example, energy is stored—in gravitational interaction with Earth—when an object is raised, and energy is released when the object falls or is lowered. Energy is also stored in the electric fields between charged particles and the magnetic fields between magnets, and it changes when these objects are moved relative to one another. Stored energy is decreased in some chemical reactions and increased in others.
 
-The term “heat” as used in everyday language refers both to thermal energy (the motion of atoms or molecules within a substance) and energy transfers by convection, conduction, and radiation (particularly infrared and light). In science, heat is used only for this second meaning; it refers to energy transferred when two objects or systems are at different temperatures. Temperature is a measure of the average kinetic energy of particles of matter. The relationship between the temperature and the total energy of a system depends on the types, states, and amounts of matter present.
+The term “heat” as used in everyday language refers both to thermal energy (the motion of atoms or molecules within a substance) and energy transfers by convection, conduction, and radiation (particularly infrared and light). In science, heat is used only for this second meaning; it refers to energy transferred when two objects or systems are at different temperatures. <<<Temperature>>> is a measure of the average kinetic energy of particles of matter. The relationship between the temperature and the total energy of a system depends on the types, states, and amounts of matter present.
 
-By the end of grade 12. Energy is a quantitative property of a system that depends on the motion and interactions of matter and radiation within that system. That there is a single quantity called energy is due to the fact that a system’s total energy is conserved, even as, within the system, energy is continually transferred from one object to another and between its various possible forms. At the macroscopic scale, energy manifests itself in multiple ways, such as in motion, sound, light, and thermal energy. “Mechanical energy” generally refers to some combination of motion and stored energy in an operating machine. “Chemical energy” generally is used to mean the energy that can be released or stored in chemical processes, and “electrical energy” may mean energy stored in a battery or energy transmitted by electric currents. Historically, different units and names were used for the energy present in these different phenomena, and it took some time before the relationships between them were recognized. These relationships are better understood at the microscopic scale, at which all of the different manifestations of energy can be modeled as either motions of particles or energy stored in fields (which mediate interactions between particles). This last concept includes radiation, a phenomenon in which energy stored in fields moves across space.
+*By the end of grade 12.* Energy is a quantitative property of a system that depends on the motion and interactions of matter and radiation within that system. That there is a single quantity called energy is due to the fact that a system’s total energy is conserved, even as, within the system, energy is continually transferred from one object to another and between its various possible forms. At the macroscopic scale, energy manifests itself in multiple ways, such as in motion, sound, light, and thermal energy. “Mechanical energy” generally refers to some combination of motion and stored energy in an operating machine. “Chemical energy” generally is used to mean the energy that can be released or stored in chemical processes, and “electrical energy” may mean energy stored in a battery or energy transmitted by electric currents. Historically, different units and names were used for the energy present in these different phenomena, and it took some time before the relationships between them were recognized. These relationships are better understood at the microscopic scale, at which all of the different manifestations of energy can be modeled as either motions of particles or energy stored in fields (which mediate interactions between particles). This last concept includes radiation, a phenomenon in which energy stored in fields moves across space.
 
-PS3.B: CONSERVATION OF ENERGY AND ENERGY TRANSFER
+*** PS3.B: CONSERVATION OF ENERGY AND ENERGY TRANSFER
 
 /What is meant by [conservation of energy]?/
 /How is energy transferred between objects or systems?/
@@ -1503,13 +1491,11 @@ When objects collide or otherwise come in contact, the motion energy of one obje
 
 Energy can also be transferred from place to place by electric currents. Heating is another process for transferring energy. Heat transfer occurs when two objects or systems are at different temperatures. Energy moves out of higher temperature objects and into lower temperature ones, cooling the former and heating the latter. This transfer happens in three different ways—by conduction within solids, by the flow of liquid or gas (convection), and by radiation, which can travel across space. Even when a system is isolated (such as Earth in space), energy is continually being transferred into and out of it by radiation. The processes underlying convection and conduction can be understood in terms of models of the possible motions of particles in matter.
 
-Page 125
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Radiation can be emitted or absorbed by matter. When matter absorbs light or infrared radiation, the energy of that radiation is transformed to thermal motion of particles in the matter, or, for shorter wavelengths (ultraviolet, X-ray), the radiation’s energy is absorbed within the atoms or molecules and may possibly ionize them by knocking out an electron.
 
 Uncontrolled systems always evolve toward more stable states—that is, toward more uniform energy distribution within the system or between the system and its environment (e.g., water flows downhill, objects that are hotter than their surrounding environment cool down). Any object or system that can degrade with no added energy is unstable. Eventually it will change or fall apart, although in some cases it may remain in the unstable state for a long time before decaying (e.g., long-lived radioactive isotopes).
 
-Grade-Level Endpoints for PS3.B
+**** Grade-Level Endpoints for PS3.B
 
 By the end of grade 2. Sunlight warms Earth’s surface.
 
@@ -1520,34 +1506,25 @@ Light also transfers energy from place to place. For example, energy radiated fr
 Energy can also be transferred from place to place by electric currents, which can then be used locally to produce motion, sound, heat, or light. The currents may have been produced to begin with by transforming the energy of motion into electrical energy (e.g., moving water driving a spinning turbine which generates electric currents).
 
 By the end of grade 8. When the motion energy of an object changes, there is inevitably some other change in energy at the same time. For example, the friction that causes a moving object to stop also results in an increase in the thermal energy in both surfaces; eventually heat energy is transferred to the surrounding environment as the surfaces cool. Similarly, to make an object start moving or to keep it moving when friction forces transfer energy away from it,
-
-Page 126
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 energy must be provided from, say, chemical (e.g., burning fuel) or electrical (e.g., an electric motor and a battery) processes.
-
-
 
 The amount of energy transfer needed to change the temperature of a matter sample by a given amount depends on the nature of the matter, the size of the sample, and the environment. Energy is transferred out of hotter regions or objects and into colder ones by the processes of conduction, convection, and radiation.
 
-By the end of grade 12. [Conservation of energy] means that the total change of energy in any system is always equal to the total energy transferred into or out of the system. Energy cannot be created or destroyed, but it can be transported from one place to another and transferred between systems.
+*By the end of grade 12.* Conservation of energy means that the total change of energy in any system is always equal to the total energy transferred into or out of the system. Energy cannot be created or destroyed, but it can be transported from one place to another and transferred between systems.
 
 Mathematical expressions, which quantify how the stored energy in a system depends on its configuration (e.g., relative positions of charged particles, compression of a spring) and how kinetic energy depends on mass and speed, allow the concept of [conservation of energy] to be used to predict and describe system behavior. The availability of energy limits what can occur in any system.
 
 Uncontrolled systems always evolve toward more stable states—that is, toward more uniform energy distribution (e.g., water flows downhill, objects hotter than their surrounding environment cool down). Any object or system that can degrade with no added energy is unstable. Eventually it will do so, but if the energy releases throughout the transition are small, the process duration can be very long (e.g., long-lived radioactive isotopes).
 
-PS3.C RELATIONSHIP BETWEEN ENERGY AND FORCES
+*** PS3.C RELATIONSHIP BETWEEN ENERGY AND FORCES
 
-How are forces related to energy?
+/How are forces related to energy?/
 
-When two objects interact, each one exerts a force on the other. These forces can transfer energy between the objects. Forces between two objects at a distance are explained by force fields (gravitational, electric, or magnetic) between them. Contact forces between colliding objects can be modeled at the microscopic level as due to electromagnetic force fields between the surface particles. When two objects interacting via a force field change their relative position, the energy in the
-
-Page 127
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-force field between them changes. For any such pair of objects the force on each object acts in the direction such that motion of that object in that direction would reduce the energy in the force field between the two objects. However, prior motion and other forces also affect the actual direction of motion.
+When two objects interact, each one exerts a force on the other. These forces can transfer energy between the objects. Forces between two objects at a distance are explained by force fields (gravitational, electric, or magnetic) between them. Contact forces between colliding objects can be modeled at the microscopic level as due to electromagnetic force fields between the surface particles. When two objects interacting via a force field change their relative position, the energy in the force field between them changes. For any such pair of objects the force on each object acts in the direction such that motion of that object in that direction would reduce the energy in the force field between the two objects. However, prior motion and other forces also affect the actual direction of motion.
 
 Patterns of motion, such as a weight bobbing on a spring or a swinging pendulum, can be understood in terms of forces at each instant or in terms of transformation of energy between the motion and one or more forms of stored energy. Elastic collisions between two objects can be modeled at the macroscopic scale using [conservation of energy] without having to examine the detailed microscopic forces.
 
-Grade Band Endpoints for PS3.C
+**** Grade Band Endpoints for PS3.C
 
 By the end of grade 2. A bigger push or pull makes things go faster. Faster speeds during a collision can cause a bigger change in shape of the colliding objects.
 
@@ -1559,12 +1536,10 @@ By the end of grade 12. Force fields (gravitational, electric, and magnetic) con
 
 When two objects interacting through a force field change relative position, the energy stored in the force field is changed. Each force between the two interacting objects acts in the direction such that motion in that direction would reduce the energy in the force field between the objects. However, prior motion and other forces also affect the actual direction of motion.
 
-Page 128
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-PS3.D: ENERGY IN CHEMICAL PROCESSES AND EVERYDAY LIFE
+*** PS3.D: ENERGY IN CHEMICAL PROCESSES AND EVERYDAY LIFE
 
-How do food and fuel provide energy?
-If energy is conserved, why do people say it is produced or used?
+/How do food and fuel provide energy?/
+/If energy is conserved, why do people say it is produced or used?/
 
 In ordinary language, people speak of “producing” or “using” energy. This refers to the fact that energy in concentrated form is useful for generating electricity, moving or heating objects, and producing light, whereas diffuse energy in the environment is not readily captured for practical use. Therefore, to produce energy typically means to convert some stored energy into a desired form—for example, the stored energy of water behind a dam is released as the water flows downhill and drives a turbine generator to produce electricity, which is then delivered to users through distribution systems. Food, fuel, and batteries are especially convenient energy resources because they can be moved from place to place to provide processes that release energy where needed. A system does not destroy energy when carrying out any process. However, the process cannot occur without energy being available. The energy is also not destroyed by the end of the process. Most often some or all of it has been transferred to heat the surrounding environment; in the same sense that paper is not destroyed when it is written on, it still exists but is not readily available for further use.
 
@@ -1572,19 +1547,13 @@ Naturally occurring food and fuel contain complex carbon-based molecules, chiefl
 
 Electric power generation is based on fossil fuels (i.e., coal, oil, and natural gas), nuclear fission, or renewable resources (e.g., solar, wind, tidal, geothermal, and hydro power). Transportation today chiefly depends on fossil fuels, but the use of electric and alternative fuel (e.g., hydrogen, biofuel) vehicles is increasing. All forms of electricity generation and transportation fuels have associated economic, social, and environmental costs and benefits, both short and long term. Technological advances and regulatory decisions can change the balance of those costs and benefits.
 
-Although energy cannot be destroyed, it can be converted to less useful forms. In designing a system for energy storage, for energy distribution, or to perform some practical task (e.g., to power an airplane), it is important to design for maximum efficiency—thereby ensuring that the largest possible fraction of the energy is used for the desired purpose rather than being transferred out of the
+Although energy cannot be destroyed, it can be converted to less useful forms. In designing a system for energy storage, for energy distribution, or to perform some practical task (e.g., to power an airplane), it is important to design for maximum efficiency—thereby ensuring that the largest possible fraction of the energy is used for the desired purpose rather than being transferred out of the system in unwanted ways (e.g., through friction, which eventually results in heat energy transfer to the surrounding environment). Improving efficiency reduces costs, waste materials, and many unintended environmental impacts.
 
-Page 129
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-system in unwanted ways (e.g., through friction, which eventually results in heat energy transfer to the surrounding environment). Improving efficiency reduces costs, waste materials, and many unintended environmental impacts.
-
-Grade Band Endpoints for PS3.D
+**** Grade Band Endpoints for PS3.D
 
 By the end of grade 2. When two objects rub against each other, this interaction is called friction. Friction between two surfaces can warm of both of them (e.g., rubbing hands together). There are ways to reduce the friction between two objects.
 
 By the end of grade 5. The expression “produce energy” typically refers to the conversion of stored energy into a desired form for practical use—for example, the stored energy of water behind a dam is released so that it flows downhill and drives a turbine generator to produce electricity. Food and fuel also release energy when they are digested or burned. When machines or animals “use” energy (e.g., to move around), most often the energy is transferred to heat the surrounding environment.
-
-
 
 The energy released by burning fuel or digesting food was once energy from the sun that was captured by plants in the chemical process that forms plant matter (from air and water). (Boundary: The fact that plants capture energy from sunlight is introduced at this grade level, but details of photosynthesis are not.)
 
@@ -1592,13 +1561,11 @@ It is important to be able to concentrate energy so that it is available for use
 
 By the end of grade 8. The chemical reaction by which plants produce complex food molecules (sugars) requires an energy input (i.e., from sunlight) to occur. In this reaction, carbon dioxide and water combine to form carbon-based organic molecules and release oxygen. (Boundary: Further details of the photosynthesis process are not taught at this grade level.)
 
-Page 130
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Both the burning of fuel and cellular digestion in plants and animals involve chemical reactions with oxygen that release stored energy. In these processes, complex molecules containing carbon react with oxygen to produce carbon dioxide and other materials.
 
 Machines can be made more efficient, that is, require less fuel input to perform a given task, by reducing friction between their moving parts and through aerodynamic design. Friction increases energy transfer to the surrounding environment by heating the affected materials.
 
-By the end of grade 12. [Nuclear fusion] processes in the center of the sun release the energy that ultimately reaches Earth as radiation. The main way in which that solar energy is captured and stored on Earth is through the complex chemical process known as photosynthesis. Solar cells are human-made devices that likewise capture the sun’s energy and produce electrical energy.
+By the end of grade 12. Nuclear fusion processes in the center of the sun release the energy that ultimately reaches Earth as radiation. The main way in which that solar energy is captured and stored on Earth is through the complex chemical process known as photosynthesis. Solar cells are human-made devices that likewise capture the sun’s energy and produce electrical energy.
 
 A variety of multistage physical and chemical processes in living organisms, particularly within their cells, account for the transport and transfer (release or uptake) of energy needed for life functions.
 
@@ -1606,35 +1573,25 @@ All forms of electricity generation and transportation fuels have associated eco
 
 Although energy cannot be destroyed, it can be converted to less useful forms—for example, to thermal energy in the surrounding environment. Machines are judged as efficient or inefficient based on the amount of energy input needed to perform a particular useful task. Inefficient machines are those that produce more waste heat while performing a task and thus require more energy input. It is therefore important to design for high efficiency so as to reduce costs, waste materials, and many environmental impacts.
 
-Core Idea PS4
+** Core Idea PS4 Waves and Their Applications in Technologies for Information Transfer
 
-Waves and Their Applications in Technologies for Information Transfer
+/How are waves used to transfer energy and information?/
 
-How are waves used to transfer energy and information?
+<<<Waves>>> are a repeating pattern of motion that transfers energy from place to place without overall displacement of matter. Light and sound are wavelike phenomena. By understanding wave properties and the interactions of electromagnetic radiation with matter, scientists and engineers can design systems for transferring information across long distances, storing information, and investigating nature on many scales—some of them far beyond direct human perception.
 
-Waves are a repeating pattern of motion that transfers energy from place to place without overall displacement of matter. Light and sound are wavelike phenomena. By understanding wave properties and the interactions of electromagnetic radiation with matter, scientists and engineers can design systems for transferring information across long distances, storing information, and investigating nature on many scales—some of them far beyond direct human perception.
+*** PS4.A: WAVE PROPERTIES
 
-Page 131
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-PS4.A: WAVE PROPERTIES
-
-What are the characteristic properties and behaviors of waves?
+/What are the characteristic properties and behaviors of waves?/
 
 Whether a wave in water, a sound wave, or a light wave, all waves have some features in common. A simple wave has a repeating pattern of specific wavelength, frequency, and amplitude. The wavelength and frequency of a wave are related to one another by the speed of travel of the wave, which, for each type of wave, depends on the medium in which the wave is traveling. Waves can be combined with other waves of the same type to produce complex information-containing patterns that can be decoded at the receiving end. Waves, which transfer energy and any encoded information without the bulk motion of matter, can travel unchanged over long distances, pass through other waves undisturbed, and be detected and decoded far from where they were produced. Information can be digitized (converted into a numerical representation), sent over long distances as a series of wave pulses, and reliably stored in computer memory.
 
 Sound is a pressure wave in air or any other material medium. The human ear and brain working together are very good at detecting and decoding patterns of information in sound (e.g., speech and music) and distinguishing them from random noise.
 
-
-
 Resonance is a phenomenon in which waves add up in phase (i.e., matched peaks and valleys), thus growing in amplitude. Structures have particular frequencies at which they resonate when some time-varying force acting on them transfers energy to them. This phenomenon (e.g., waves in a stretched string, vibrating air in a pipe) is used in the design of all musical instruments and in the production of sound by the human voice.
 
-When a wave passes an object that is small compared with its wavelength, the wave is not much affected; for this reason, some things are too small to see with visible light, which is a wave phenomenon with a limited range of wavelengths
+When a wave passes an object that is small compared with its wavelength, the wave is not much affected; for this reason, some things are too small to see with visible light, which is a wave phenomenon with a limited range of wavelengths corresponding to each color. When a wave meets the surface between two different materials or conditions (e.g., air to water), part of the wave is reflected at that surface and another part continues on, but at a different speed. The change of speed of the wave when passing from one medium to another can cause the wave to change direction or refract. These wave properties are used in many applications (e.g., lenses, seismic probing of Earth).
 
-Page 132
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-corresponding to each color. When a wave meets the surface between two different materials or conditions (e.g., air to water), part of the wave is reflected at that surface and another part continues on, but at a different speed. The change of speed of the wave when passing from one medium to another can cause the wave to change direction or refract. These wave properties are used in many applications (e.g., lenses, seismic probing of Earth).
-
-Grade Band Endpoints for PS4.A
+**** Grade Band Endpoints for PS4.A
 
 By the end of grade 2. Waves, which are regular patterns of motion, can be made in water by disturbing the surface. When waves move across the surface of deep water, the water goes up and down in place; it does not move in the direction of the wave—observe, for example, a bobbing cork or seabird—except when the water meets the beach. Sound can make matter vibrate, and vibrating matter can make sound.
 
@@ -1648,31 +1605,17 @@ Geologists use seismic waves and their reflection at interfaces between layers t
 
 By the end of grade 12. The wavelength and frequency of a wave are related to one another by the speed of travel of the wave, which depends on the type of wave and the medium through which it is passing. The reflection, refraction, and transmission of waves at an interface between two media can be modeled on the basis of these properties.
 
-Combining waves of different frequencies can make a wide variety of patterns and thereby encode and transmit information. Information can be digitized
-
-Page 133
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-(e.g., a picture stored as the values of an array of pixels); in this form, it can be stored reliably in computer memory and sent over long distances as a series of wave pulses.
-
-
+Combining waves of different frequencies can make a wide variety of patterns and thereby encode and transmit information. Information can be digitized (e.g., a picture stored as the values of an array of pixels); in this form, it can be stored reliably in computer memory and sent over long distances as a series of wave pulses.
 
 Resonance is a phenomenon in which waves add up in phase in a structure, growing in amplitude due to energy input near the natural vibration frequency. Structures have particular frequencies at which they resonate. This phenomenon (e.g., waves in a stretched string, vibrating air in a pipe) is used in speech and in the design of all musical instruments.
 
-PS4.B: ELECTROMAGNETIC RADIATION
+*** PS4.B: ELECTROMAGNETIC RADIATION
 
-What is light?
-How can one explain the varied effects that involve light?
-What other forms of electromagnetic radiation are there?
+/What is light?/
+/How can one explain the varied effects that involve light?/
+/What other forms of electromagnetic radiation are there?/
 
-Electromagnetic radiation (e.g., radio, microwaves, light) can be modeled as a wave pattern of changing electric and magnetic fields or, alternatively, as particles. Each model is useful for understanding aspects of the phenomenon and its inter-actions with matter, and quantum theory relates the two models. Electromagnetic
-
-By understanding wave properties and the interactions of electromagnetic radiation with matter, scientists and engineers can design systems for transferring information across long distances, storing information, and investigating nature on many scales—some of them far beyond direct human perception.
-
-Page 134
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-
-waves can be detected over a wide range of frequencies, of which the visible spectrum of colors detectable by human eyes is just a small part. Many modern technologies are based on the manipulation of electromagnetic waves.
+Electromagnetic radiation (e.g., radio, microwaves, light) can be modeled as a wave pattern of changing electric and magnetic fields or, alternatively, as particles. Each model is useful for understanding aspects of the phenomenon and its inter-actions with matter, and quantum theory relates the two models. Electromagnetic waves can be detected over a wide range of frequencies, of which the visible spectrum of colors detectable by human eyes is just a small part. Many modern technologies are based on the manipulation of electromagnetic waves.
 
 All electromagnetic radiation travels through a vacuum at the same speed, called the speed of light. Its speed in any given medium depends on its wavelength and the properties of that medium. At the surface between two media, like any wave, light can be reflected, refracted (its path bent), or absorbed. What occurs depends on properties of the surface and the wavelength of the light. When shorter wavelength electromagnetic radiation (ultraviolet, X-rays, gamma rays) is absorbed in matter, it can ionize atoms and cause damage to living cells. However, because X-rays can travel through soft body matter for some distance but are more rapidly absorbed by denser matter, particularly bone, they are useful for medical imaging. Photovoltaic materials emit electrons when they absorb light of a high-enough frequency. This phenomenon is used in barcode scanners and “electric eye” systems, as well as in solar cells. It is best explained using a particle model of light.
 
