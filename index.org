@@ -156,6 +156,9 @@ The Committee on a Conceptual Framework for New K-12 Science Education Standards
 The committee’s charge was to develop a conceptual framework that would specify core ideas in the life sciences, physical sciences, earth and space sciences, and engineering and technology, as well as crosscutting concepts and practices, around which standards should be developed. The committee was also charged with articulating how these disciplinary ideas and crosscutting concepts intersect for at least three grade levels and to develop guidance for implementation (see Box 1-1).
 
 **** Scope and Approach
+:PROPERTIES:
+:UNNUMBERED: t 
+:END:
 
 The committee carried out the charge through an iterative process of amassing information, deliberating on it, identifying gaps, gathering further information to fill these gaps, and holding further discussions. In our search for particulars, we held three public fact-finding meetings, reviewed published reports and unpublished research, and commissioned experts to prepare and present papers. At our fourth meeting, we deliberated on the form and structure of the framework and on the content of the report’s supporting chapters, to prepare a draft framework for public release in July 2010. During the fifth and sixth meetings, we considered the feedback received from the public and developed a plan for revising the draft framework based on this input (see below for further details).
 
